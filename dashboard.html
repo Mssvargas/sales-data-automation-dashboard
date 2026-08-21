@@ -1,0 +1,343 @@
+<title>Painel de Vendas — Loja Fictícia</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --surface-page:   #f9f9f7;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --grid:           #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+    --series-1:       #2a78d6;
+    --series-1-wash:  rgba(42,120,214,0.10);
+    --good-text:      #006300;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .viz-root {
+      color-scheme: dark;
+      --surface-1:      #1a1a19;
+      --surface-page:   #0d0d0d;
+      --text-primary:   #ffffff;
+      --text-secondary: #c3c2b7;
+      --text-muted:     #898781;
+      --grid:           #2c2c2a;
+      --baseline:       #383835;
+      --border:         rgba(255,255,255,0.10);
+      --series-1:       #3987e5;
+      --series-1-wash:  rgba(57,135,229,0.14);
+      --good-text:      #0ca30c;
+    }
+  }
+  :root[data-theme="dark"] .viz-root {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --surface-page:   #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --grid:           #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-1:       #3987e5;
+    --series-1-wash:  rgba(57,135,229,0.14);
+    --good-text:      #0ca30c;
+  }
+
+  .viz-root {
+    background: var(--surface-page);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 32px 20px 64px;
+    box-sizing: border-box;
+    min-height: 100%;
+  }
+  .viz-root * { box-sizing: border-box; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+
+  header.page { margin-bottom: 28px; }
+  header.page .eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+    color: var(--text-muted); margin: 0 0 6px;
+  }
+  header.page h1 { font-size: 24px; font-weight: 600; margin: 0 0 6px; }
+  header.page p { font-size: 14px; color: var(--text-secondary); margin: 0; max-width: 640px; line-height: 1.5; }
+
+  .stat-row {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px; margin-bottom: 20px;
+  }
+  .stat-tile {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .stat-tile .label { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 8px; }
+  .stat-tile .value { font-size: 28px; font-weight: 600; line-height: 1.1; }
+  .stat-tile .sub { font-size: 12px; color: var(--good-text); margin-top: 6px; font-weight: 500; }
+
+  .card {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px;
+    padding: 20px 22px 16px; margin-bottom: 16px;
+  }
+  .card h2 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+  .card .card-sub { font-size: 12.5px; color: var(--text-muted); margin: 0 0 14px; }
+
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 720px) { .row-2 { grid-template-columns: 1fr; } }
+
+  svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--text-secondary); }
+  .axis-label { font-size: 11px; fill: var(--text-muted); }
+  .value-label { font-size: 11.5px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  .bar-mark { fill: var(--series-1); }
+  .grid-line { stroke: var(--grid); stroke-width: 1; }
+  .baseline { stroke: var(--baseline); stroke-width: 1; }
+
+  .hover-rect { fill: transparent; }
+  .hover-rect:hover, .hover-rect.active { fill: var(--series-1); opacity: 0.06; }
+
+  .tooltip {
+    position: absolute; pointer-events: none; background: var(--text-primary); color: var(--surface-1);
+    font-size: 12px; padding: 6px 10px; border-radius: 6px; white-space: nowrap;
+    transform: translate(-50%, -110%); opacity: 0; transition: opacity .08s ease; z-index: 5;
+    font-variant-numeric: tabular-nums;
+  }
+  .tooltip.show { opacity: 1; }
+  .chart-wrap { position: relative; }
+
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.data-table th {
+    text-align: left; font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .02em;
+    color: var(--text-muted); padding: 8px 10px; border-bottom: 1px solid var(--grid);
+  }
+  table.data-table th.num, table.data-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  table.data-table td { padding: 9px 10px; border-bottom: 1px solid var(--grid); color: var(--text-secondary); }
+  table.data-table tr:last-child td { border-bottom: none; }
+  table.data-table td.name { color: var(--text-primary); }
+
+  footer.note {
+    margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border);
+    font-size: 12.5px; color: var(--text-muted); line-height: 1.6; max-width: 680px;
+  }
+  footer.note strong { color: var(--text-secondary); }
+</style>
+
+<div class="viz-root">
+  <div class="wrap">
+    <header class="page">
+      <p class="eyebrow">Loja Fictícia · Jan–Jul 2026</p>
+      <h1>Painel de Vendas</h1>
+      <p>Gerado automaticamente a partir de uma planilha exportada com datas em três formatos diferentes, categorias com grafia inconsistente e preços em texto — o script trata, valida e recalcula tudo sozinho.</p>
+    </header>
+
+    <div class="stat-row">
+      <div class="stat-tile">
+        <div class="label">Receita total</div>
+        <div class="value">R$ 55.421,95</div>
+      </div>
+      <div class="stat-tile">
+        <div class="label">Pedidos</div>
+        <div class="value">362</div>
+      </div>
+      <div class="stat-tile">
+        <div class="label">Ticket médio</div>
+        <div class="value">R$ 153,10</div>
+      </div>
+      <div class="stat-tile">
+        <div class="label">Registros inválidos descartados</div>
+        <div class="value">0</div>
+        <div class="sub">100% dos dados aproveitados</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Receita mensal</h2>
+      <p class="card-sub">Janeiro a julho de 2026</p>
+      <div class="chart-wrap" id="chart-line"></div>
+    </div>
+
+    <div class="card">
+      <h2>Receita por categoria</h2>
+      <p class="card-sub">Vestidos e calçados lideram o mix de produtos</p>
+      <div class="chart-wrap" id="chart-categoria"></div>
+    </div>
+
+    <div class="row-2">
+      <div class="card">
+        <h2>Receita por canal de venda</h2>
+        <p class="card-sub">Mercado Livre à frente do site próprio</p>
+        <div class="chart-wrap" id="chart-canal"></div>
+      </div>
+      <div class="card">
+        <h2>Receita por cidade</h2>
+        <p class="card-sub">Campinas concentra a maior fatia</p>
+        <div class="chart-wrap" id="chart-cidade"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Top 10 produtos</h2>
+      <p class="card-sub">Por receita gerada no período</p>
+      <table class="data-table">
+        <thead>
+          <tr><th>Produto</th><th class="num">Receita</th></tr>
+        </thead>
+        <tbody id="table-produtos"></tbody>
+      </table>
+    </div>
+
+    <footer class="note">
+      <strong>Sobre este painel:</strong> peça de portfólio construída para demonstrar automação de limpeza de dados (Python/pandas) + visualização. O mesmo pipeline gera também uma planilha Excel executiva com abas prontas (Resumo, Por Categoria, Por Canal, Por Mês, Top Produtos) a partir do CSV bruto.
+    </footer>
+  </div>
+</div>
+
+<script>
+(function () {
+  const DATA = {
+    por_mes: {"2026-01": 5662.99, "2026-02": 9998.99, "2026-03": 8277.57, "2026-04": 5886.51, "2026-05": 8805.94, "2026-06": 10403.91, "2026-07": 6386.04},
+    por_categoria: {"Vestidos": 12482.84, "Calçados": 10614.95, "Calças": 8913.00, "Jaquetas": 7395.37, "Moletons": 5674.33, "Blusas": 4138.83, "Camisetas": 3854.57, "Shorts": 2348.06},
+    por_canal: {"Mercado Livre": 12194.69, "Site": 11621.47, "Instagram": 10934.59, "WhatsApp": 9791.64, "Loja Física": 8388.91, "Não informado": 2490.65},
+    por_cidade: {"Campinas": 14184.71, "Sorocaba": 10755.16, "Santos": 10424.69, "São Paulo": 10168.60, "Ribeirão Preto": 9888.79},
+    top_produtos: {"Jaqueta Jeans": 7395.37, "Vestido Longo Festa": 7187.71, "Tênis Casual Branco": 6700.54, "Calça Jeans Skinny": 6287.18, "Moletom Capuz": 5674.33, "Vestido Floral": 5295.13, "Blusa de Frio Tricô": 4138.83, "Sandália Rasteira": 3914.41, "Calça Jeans Reta": 2625.82, "Camiseta Estampada": 2539.88}
+  };
+
+  const MESES_PT = {"01":"Jan","02":"Fev","03":"Mar","04":"Abr","05":"Mai","06":"Jun","07":"Jul","08":"Ago","09":"Set","10":"Out","11":"Nov","12":"Dez"};
+
+  function brl(v) {
+    return v.toLocaleString("pt-BR", {style: "currency", currency: "BRL", maximumFractionDigits: 0});
+  }
+
+  function makeTooltip(container) {
+    const tip = document.createElement("div");
+    tip.className = "tooltip";
+    container.appendChild(tip);
+    return {
+      show(x, y, text) {
+        tip.textContent = text;
+        tip.style.left = x + "px";
+        tip.style.top = y + "px";
+        tip.classList.add("show");
+      },
+      hide() { tip.classList.remove("show"); }
+    };
+  }
+
+  // ---- Horizontal bar chart (nominal categories, single hue) ----
+  function renderBarChart(containerId, dataObj, opts) {
+    opts = opts || {};
+    const container = document.getElementById(containerId);
+    const entries = Object.entries(dataObj).sort((a, b) => b[1] - a[1]);
+    const max = Math.max(...entries.map(e => e[1]));
+    const rowH = 34, labelW = opts.labelW || 130, barMaxW = 560, padTop = 6, padBottom = 6;
+    const width = labelW + barMaxW + 90;
+    const height = entries.length * rowH + padTop + padBottom;
+
+    let svg = `<svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width:${width}px" height="${height}">`;
+    entries.forEach(([name, val], i) => {
+      const y = padTop + i * rowH;
+      const barW = (val / max) * barMaxW;
+      const cy = y + rowH / 2;
+      svg += `
+        <text x="0" y="${cy + 4}" class="axis-label">${name}</text>
+        <rect x="${labelW}" y="${cy - 8}" width="${barMaxW}" height="16" fill="transparent" class="hover-rect" data-x="${labelW}" data-w="${barW}" data-y="${cy}"></rect>
+        <rect x="${labelW}" y="${cy - 8}" width="${barW}" height="16" rx="4" class="bar-mark" style="pointer-events:none"></rect>
+        <text x="${labelW + barW + 8}" y="${cy + 4}" class="value-label" style="pointer-events:none">${brl(val)}</text>
+      `;
+    });
+    svg += `</svg>`;
+    container.innerHTML = svg;
+
+    const tooltip = makeTooltip(container);
+    container.querySelectorAll(".hover-rect").forEach((rect, i) => {
+      const [name, val] = entries[i];
+      rect.addEventListener("mousemove", (e) => {
+        const rectBounds = container.getBoundingClientRect();
+        tooltip.show(e.clientX - rectBounds.left, e.clientY - rectBounds.top - 6, `${name}: ${brl(val)}`);
+      });
+      rect.addEventListener("mouseleave", () => tooltip.hide());
+    });
+  }
+
+  // ---- Line chart (single series, time) ----
+  function renderLineChart(containerId, dataObj) {
+    const container = document.getElementById(containerId);
+    const entries = Object.entries(dataObj);
+    const values = entries.map(e => e[1]);
+    const max = Math.max(...values), min = 0;
+    const width = 640, height = 220, padL = 50, padR = 16, padT = 16, padB = 30;
+    const plotW = width - padL - padR, plotH = height - padT - padB;
+
+    const x = i => padL + (i / (entries.length - 1)) * plotW;
+    const y = v => padT + plotH - ((v - min) / (max - min)) * plotH;
+
+    const points = entries.map((e, i) => [x(i), y(e[1])]);
+    const linePath = points.map((p, i) => (i === 0 ? "M" : "L") + p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
+    const areaPath = linePath + ` L${x(entries.length - 1)},${padT + plotH} L${x(0)},${padT + plotH} Z`;
+
+    const ticks = 4;
+    let gridSvg = "";
+    for (let t = 0; t <= ticks; t++) {
+      const val = (max / ticks) * t;
+      const gy = y(val);
+      gridSvg += `<line x1="${padL}" y1="${gy}" x2="${width - padR}" y2="${gy}" class="grid-line"></line>
+                  <text x="${padL - 8}" y="${gy + 4}" text-anchor="end" class="axis-label">${(val/1000).toFixed(0)}k</text>`;
+    }
+
+    let labelsSvg = "";
+    entries.forEach(([mes], i) => {
+      const [, mm] = mes.split("-");
+      labelsSvg += `<text x="${x(i)}" y="${height - 8}" text-anchor="middle" class="axis-label">${MESES_PT[mm]}</text>`;
+    });
+
+    let dotsSvg = "";
+    points.forEach(([px, py], i) => {
+      dotsSvg += `<circle cx="${px}" cy="${py}" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" class="line-dot" data-i="${i}"></circle>`;
+    });
+
+    const lastPoint = points[points.length - 1];
+    const lastVal = values[values.length - 1];
+
+    let svg = `<svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width:${width}px" height="${height}">
+      ${gridSvg}
+      <line x1="${padL}" y1="${padT + plotH}" x2="${width - padR}" y2="${padT + plotH}" class="baseline"></line>
+      <path d="${areaPath}" fill="var(--series-1-wash)" stroke="none"></path>
+      <path d="${linePath}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path>
+      ${dotsSvg}
+      <text x="${lastPoint[0]}" y="${lastPoint[1] - 12}" text-anchor="end" class="value-label" font-weight="600">${brl(lastVal)}</text>
+      ${labelsSvg}
+    </svg>`;
+    container.innerHTML = svg;
+
+    const tooltip = makeTooltip(container);
+    container.querySelectorAll(".line-dot").forEach((dot) => {
+      const i = +dot.dataset.i;
+      const [mes, val] = entries[i];
+      const [, mm] = mes.split("-");
+      dot.style.cursor = "pointer";
+      const wrapEl = dot;
+      const showTip = (e) => {
+        const rectBounds = container.getBoundingClientRect();
+        const cx = +dot.getAttribute("cx"), cy = +dot.getAttribute("cy");
+        tooltip.show(cx, cy - 10, `${MESES_PT[mm]}/2026: ${brl(val)}`);
+      };
+      dot.addEventListener("mouseenter", showTip);
+      dot.addEventListener("mouseleave", () => tooltip.hide());
+    });
+  }
+
+  function renderTable(bodyId, dataObj) {
+    const tbody = document.getElementById(bodyId);
+    const entries = Object.entries(dataObj).sort((a, b) => b[1] - a[1]);
+    tbody.innerHTML = entries.map(([name, val]) =>
+      `<tr><td class="name">${name}</td><td class="num">${brl(val)}</td></tr>`
+    ).join("");
+  }
+
+  renderLineChart("chart-line", DATA.por_mes);
+  renderBarChart("chart-categoria", DATA.por_categoria, {labelW: 110});
+  renderBarChart("chart-canal", DATA.por_canal, {labelW: 110});
+  renderBarChart("chart-cidade", DATA.por_cidade, {labelW: 120});
+  renderTable("table-produtos", DATA.top_produtos);
+})();
+</script>

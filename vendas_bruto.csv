@@ -1,0 +1,363 @@
+ID Pedido,Data,Produto,Categoria,Quantidade,Valor Total (R$),Canal de Venda,Cidade
+1000,09/01/2026, Camiseta Basica Branca ,Camiseta,1,39.9,,Ribeirao Preto
+1001,17-01-2026,Calca Jeans Reta,Calcas,1,101.92,Loja Fisica,Ribeirao Preto
+1002,2026-01-23,Camiseta Basica Branca,Camisetas,1,39.9,Loja Fisica,Campinas
+1003,2026-01-28,Camiseta Estampada,camisetas,2,99.8,Instagram,Santos
+1004,27-01-2026,Shorts Sarja,Shorts,2,"119,8",Mercado Livre,Campinas
+1005,28/01/2026,Vestido Floral,Vestidos,1,80.91,WhatsApp,Santos
+1006,09-01-2026,Calca Jeans Reta,CALCAS,3,287.76,Instagram,Ribeirao Preto
+1007,09-01-2026,Moletom Capuz,moletom,3,254.75,Loja Fisica,Sorocaba
+1008,2026-01-13,Camiseta Basica Branca,camisetas,1,39.9,Mercado Livre,Sorocaba
+1009,2026-01-05,Sandalia Rasteira,Calçados,1,69.9,Mercado Livre,Ribeirao Preto
+1010,08/01/2026,Jaqueta Jeans,Jaquetas,2,"287,82",Instagram,Sao Paulo
+1011,20/01/2026,Sandalia Rasteira,Calçados,2,125.82,Mercado Livre,Santos
+1012,24/01/2026, Camiseta Basica Branca ,Camiseta,3,101.74,WhatsApp,Sorocaba
+1013,17/01/2026,Blusa de Frio Trico,Blusas,2,"159,8",WhatsApp,Ribeirao Preto
+1014,2026-01-20,Shorts Sarja,Shorts,2,119.8,Instagram,Sorocaba
+1015,19/01/2026,Camiseta Basica Branca,Camisetas,1,31.92,Site,Sao Paulo
+1016,18/01/2026,Sandalia Rasteira,Calçados,1,59.42,Mercado Livre,Santos
+1017,2026-01-23,Blusa de Frio Trico,Blusas,2,127.84,WhatsApp,Santos
+1018,01-01-2026, Camiseta Estampada ,camisetas,2,99.8,Mercado Livre,Campinas
+1019,2026-01-28,Camiseta Estampada,Camisetas,1,"42,41",Loja Fisica,Sorocaba
+1020,2026-01-08,Tenis Casual Branco,Calçados,2,299.8,Instagram,Sao Paulo
+1021,22-01-2026,Blusa de Frio Trico,Blusas,3,239.7,Instagram,Santos
+1022,2026-01-18,Calca Jeans Reta,Calcas,1,107.91,Loja Fisica,Sorocaba
+1023,02-01-2026,Shorts Sarja,Shorts,2,119.8,Instagram,Campinas
+1024,2026-01-06,Jaqueta Jeans,Jaquetas,1,143.91,WhatsApp,Santos
+1025,05/01/2026,Shorts Sarja,Shorts,1,"59,9",Instagram,Ribeirao Preto
+1026,16-01-2026, Camiseta Basica Branca ,Camiseta,2,"79,8",Instagram,Ribeirao Preto
+1027,13/01/2026, Sandalia Rasteira ,Calcados,2,"139,8",Mercado Livre,Ribeirao Preto
+1028,09/01/2026,Tenis Casual Branco,Calçados,3,"359,76",WhatsApp,Campinas
+1029,25/01/2026,Moletom Capuz,moletom,1,"89,91",Mercado Livre,Ribeirao Preto
+1030,12/01/2026,Vestido Floral,Vestidos,1,89.9,WhatsApp,Campinas
+1031,22-01-2026,Sandalia Rasteira,Calcados,1,55.92,Instagram,Campinas
+1032,10-01-2026,Calca Jeans Skinny,Calça,1,103.92,WhatsApp,Campinas
+1033,03-01-2026,Vestido Floral,Vestidos,2,"179,8",Instagram,Sao Paulo
+1034,15-01-2026, Calca Jeans Skinny ,CALCAS,3,350.73,Mercado Livre,Sao Paulo
+1035,2026-01-02, Calca Jeans Skinny ,CALCAS,2,220.83,Loja Fisica,Santos
+1036,07-01-2026,Camiseta Basica Branca,camisetas,1,31.92,Instagram,Sorocaba
+1037,08/01/2026,Tenis Casual Branco,Calcados,1,134.91,Instagram,Campinas
+1038,09/01/2026,Sandalia Rasteira,Calcados,3,"209,7",Site,Sao Paulo
+1039,10/01/2026,Moletom Capuz,moletom,1,99.9,Loja Fisica,Santos
+1040,21-01-2026,Vestido Floral,vestido,2,"143,84",Mercado Livre,Sorocaba
+1041,09/01/2026,Calca Jeans Skinny,CALCAS,1,110.42,Site,Sorocaba
+1042,19/02/2026,Camiseta Estampada,camisetas,1,49.9,Site,Sao Paulo
+1043,2026-02-12,Blusa de Frio Trico,Blusas,1,63.92,WhatsApp,Ribeirao Preto
+1044,2026-02-22, Vestido Floral ,vestido,1,80.91,WhatsApp,Ribeirao Preto
+1045,20-02-2026,Sandalia Rasteira,Calcados,1,"62,91",Mercado Livre,Sao Paulo
+1046,2026-02-15,Tenis Casual Branco,Calçados,2,239.84,Loja Fisica,Ribeirao Preto
+1047,2026-02-03, Calca Jeans Skinny ,CALCAS,2,207.84,Mercado Livre,Sorocaba
+1048,26/02/2026,Vestido Floral,Vestidos,1,89.9,Instagram,Campinas
+1049,21-02-2026,Moletom Capuz,moletom,1,"79,92",Site,Santos
+1050,08/02/2026,Camiseta Estampada,camisetas,3,127.24,Site,Sao Paulo
+1051,22-02-2026,Calca Jeans Skinny,Calça,2,220.83,WhatsApp,Santos
+1052,06-02-2026,Shorts Sarja,Shorts,2,"107,82",WhatsApp,Campinas
+1053,2026-02-09,Moletom Capuz,Moletons,1,79.92,WhatsApp,Campinas
+1054,2026-02-08,Calca Jeans Skinny,Calcas,3,389.7,Loja Fisica,Sao Paulo
+1055,2026-02-27,Camiseta Basica Branca,Camisetas,2,"67,83",Instagram,Ribeirao Preto
+1056,18-02-2026,Jaqueta Jeans,Jaquetas,3,"407,75",Mercado Livre,Campinas
+1057,22-02-2026,Jaqueta Jeans,Jaquetas,2,255.84,Loja Fisica,Santos
+1058,03-02-2026, Jaqueta Jeans ,Jaquetas,2,319.8,Site,Campinas
+1059,2026-02-25,Vestido Longo Festa,vestido,1,170.91,WhatsApp,Sao Paulo
+1060,21/02/2026,Vestido Longo Festa,Vestidos,3,"569,7",Instagram,Campinas
+1061,22/02/2026,Calca Jeans Skinny,Calça,2,"259,8",Site,Sorocaba
+1062,25/02/2026,Blusa de Frio Trico,Blusas,1,79.9,Mercado Livre,Sao Paulo
+1063,23/02/2026,Jaqueta Jeans,Jaquetas,1,135.91,Loja Fisica,Sao Paulo
+1064,26/02/2026, Camiseta Estampada ,Camiseta,1,42.41,,Sorocaba
+1065,2026-02-04,Jaqueta Jeans,Jaquetas,1,127.92,Site,Campinas
+1066,2026-02-15,Vestido Floral,vestido,3,229.25,WhatsApp,Sorocaba
+1067,2026-02-25, Moletom Capuz ,Moletons,2,169.83,Site,Sorocaba
+1068,2026-02-26,Calca Jeans Reta,Calça,1,119.9,Mercado Livre,Sorocaba
+1069,2026-02-14,Calca Jeans Reta,CALCAS,2,"239,8",Site,Santos
+1070,10-02-2026,Jaqueta Jeans,Jaquetas,2,319.8,Site,Ribeirao Preto
+1071,2026-02-23, Vestido Longo Festa ,vestido,1,"189,9",WhatsApp,Campinas
+1072,07/02/2026,Shorts Sarja,Shorts,3,161.73,WhatsApp,Ribeirao Preto
+1073,10/02/2026,Camiseta Estampada,Camisetas,1,"49,9",,Sao Paulo
+1074,10-02-2026,Camiseta Basica Branca,Camiseta,1,31.92,Site,Sao Paulo
+1075,06/02/2026,Moletom Capuz,moletom,1,"89,91",Instagram,Sao Paulo
+1076,05-02-2026,Camiseta Basica Branca,Camisetas,1,39.9,Loja Fisica,Sao Paulo
+1077,25-02-2026,Tenis Casual Branco,Calcados,2,269.82,Site,Sorocaba
+1078,20-02-2026,Tenis Casual Branco,Calcados,1,"149,9",Loja Fisica,Sorocaba
+1079,2026-02-01,Camiseta Estampada,Camisetas,2,"79,84",Mercado Livre,Santos
+1080,03-02-2026,Blusa de Frio Trico,Blusas,1,79.9,Mercado Livre,Campinas
+1081,03/02/2026,Vestido Floral,Vestidos,1,89.9,Mercado Livre,Ribeirao Preto
+1082,09-02-2026,Vestido Floral,vestido,2,161.82,Site,Sao Paulo
+1083,01/02/2026,Tenis Casual Branco,Calçados,1,119.92,Mercado Livre,Ribeirao Preto
+1084,25/02/2026,Vestido Floral,Vestidos,2,152.83,Site,Sorocaba
+1085,2026-02-16,Moletom Capuz,Moletons,2,199.8,WhatsApp,Sao Paulo
+1086,27-02-2026,Vestido Floral,vestido,1,"80,91",Instagram,Sorocaba
+1087,22-02-2026,Shorts Sarja,Shorts,2,107.82,Instagram,Campinas
+1088,2026-02-07,Moletom Capuz,Moletons,2,199.8,,Santos
+1089,23/02/2026,Sandalia Rasteira,Calcados,1,"59,42",Instagram,Ribeirao Preto
+1090,04-02-2026,Camiseta Estampada,camisetas,1,44.91,WhatsApp,Ribeirao Preto
+1091,15-02-2026,Moletom Capuz,Moletons,1,89.91,Loja Fisica,Ribeirao Preto
+1092,11-02-2026,Vestido Floral,vestido,1,89.9,WhatsApp,Sorocaba
+1093,2026-02-18,Calca Jeans Skinny,Calça,1,129.9,Mercado Livre,Ribeirao Preto
+1094,2026-02-19,Blusa de Frio Trico,Blusas,1,71.91,Instagram,Sorocaba
+1095,16/02/2026,Jaqueta Jeans,Jaquetas,1,135.91,Mercado Livre,Sorocaba
+1096,01-02-2026,Shorts Sarja,Shorts,1,53.91,Loja Fisica,Sao Paulo
+1097,21/02/2026,Blusa de Frio Trico,Blusas,1,63.92,Mercado Livre,Santos
+1098,20/02/2026,Moletom Capuz,Moletons,1,79.92,WhatsApp,Campinas
+1099,15/02/2026,Sandalia Rasteira,Calcados,3,"209,7",Instagram,Sao Paulo
+1100,08-02-2026,Jaqueta Jeans,Jaquetas,2,271.83,Loja Fisica,Campinas
+1101,16-02-2026,Sandalia Rasteira,Calcados,1,69.9,Site,Sorocaba
+1102,22-02-2026,Moletom Capuz,moletom,1,"99,9",Site,Sorocaba
+1103,2026-02-15,Blusa de Frio Trico,Blusas,1,71.91,Site,Sao Paulo
+1104,01-02-2026,Blusa de Frio Trico,Blusas,2,159.8,Instagram,Ribeirao Preto
+1105,2026-02-27,Tenis Casual Branco,Calçados,1,127.42,WhatsApp,Campinas
+1106,21/02/2026,Blusa de Frio Trico,Blusas,3,"191,76",Instagram,Sorocaba
+1107,2026-02-10, Calca Jeans Skinny ,Calcas,3,350.73,Loja Fisica,Campinas
+1108,27/02/2026,Shorts Sarja,Shorts,1,53.91,WhatsApp,Sorocaba
+1109,28-03-2026,Sandalia Rasteira,Calçados,1,"69,9",Site,Sao Paulo
+1110,2026-03-19,Blusa de Frio Trico,Blusas,3,239.7,Instagram,Campinas
+1111,21/03/2026, Vestido Longo Festa ,Vestidos,3,"512,73",,Santos
+1112,04/03/2026,Moletom Capuz,Moletons,2,199.8,Site,Santos
+1113,19-03-2026,Shorts Sarja,Shorts,3,179.7,Site,Sao Paulo
+1114,2026-03-23,Vestido Floral,Vestidos,1,"80,91",Site,Campinas
+1115,2026-03-02, Shorts Sarja ,Shorts,1,"59,9",Instagram,Santos
+1116,2026-03-26, Camiseta Basica Branca ,Camisetas,1,39.9,Mercado Livre,Campinas
+1117,11/03/2026,Calca Jeans Reta,Calcas,2,239.8,WhatsApp,Campinas
+1118,28/03/2026,Camiseta Estampada,Camiseta,1,"49,9",WhatsApp,Campinas
+1119,14-03-2026,Calca Jeans Skinny,CALCAS,1,103.92,Instagram,Santos
+1120,20/03/2026,Moletom Capuz,Moletons,3,239.76,Mercado Livre,Sorocaba
+1121,14-03-2026,Moletom Capuz,moletom,1,89.91,Site,Sao Paulo
+1122,20-03-2026,Calca Jeans Skinny,Calça,2,220.83,WhatsApp,Santos
+1123,04-03-2026,Tenis Casual Branco,Calçados,1,119.92,Mercado Livre,Campinas
+1124,14-03-2026,Moletom Capuz,moletom,1,99.9,Site,Sorocaba
+1125,03/03/2026,Moletom Capuz,Moletons,1,89.91,Instagram,Sorocaba
+1126,22/03/2026,Shorts Sarja,Shorts,2,119.8,Site,Sao Paulo
+1127,05-03-2026,Tenis Casual Branco,Calcados,2,299.8,Instagram,Sorocaba
+1128,2026-03-26, Tenis Casual Branco ,Calcados,2,254.83,Mercado Livre,Ribeirao Preto
+1129,2026-03-06, Vestido Floral ,Vestidos,3,269.7,WhatsApp,Sorocaba
+1130,05-03-2026,Jaqueta Jeans,Jaquetas,3,479.7,Instagram,Ribeirao Preto
+1131,2026-03-24,Vestido Longo Festa,vestido,2,322.83,,Sao Paulo
+1132,15-03-2026,Camiseta Estampada,camisetas,2,"89,82",Mercado Livre,Santos
+1133,2026-03-04,Vestido Longo Festa,vestido,3,455.76,Mercado Livre,Santos
+1134,01/03/2026,Tenis Casual Branco,Calcados,1,"149,9",Loja Fisica,Sorocaba
+1135,2026-03-05,Jaqueta Jeans,Jaquetas,2,255.84,Loja Fisica,Ribeirao Preto
+1136,14/03/2026,Jaqueta Jeans,Jaquetas,2,319.8,WhatsApp,Ribeirao Preto
+1137,13/03/2026,Vestido Floral,Vestidos,1,89.9,Mercado Livre,Santos
+1138,14-03-2026,Camiseta Estampada,Camisetas,2,84.83,Instagram,Santos
+1139,17-03-2026,Calca Jeans Skinny,Calcas,1,110.42,Mercado Livre,Campinas
+1140,08/03/2026,Sandalia Rasteira,Calcados,1,69.9,Loja Fisica,Campinas
+1141,2026-03-16,Calca Jeans Skinny,CALCAS,2,220.83,Site,Ribeirao Preto
+1142,2026-03-05,Sandalia Rasteira,Calçados,1,62.91,Site,Sorocaba
+1143,2026-03-15, Camiseta Estampada ,camisetas,1,49.9,WhatsApp,Sorocaba
+1144,15-03-2026,Tenis Casual Branco,Calçados,2,239.84,Instagram,Santos
+1145,17/03/2026,Tenis Casual Branco,Calçados,1,"134,91",Instagram,Sorocaba
+1146,2026-03-23,Camiseta Basica Branca,Camisetas,2,67.83,Mercado Livre,Ribeirao Preto
+1147,22-03-2026,Jaqueta Jeans,Jaquetas,1,127.92,WhatsApp,Sao Paulo
+1148,11/03/2026,Vestido Floral,Vestidos,2,143.84,Loja Fisica,Sorocaba
+1149,23/03/2026,Calca Jeans Skinny,CALCAS,1,110.42,Site,Sorocaba
+1150,21-03-2026,Blusa de Frio Trico,Blusas,2,"135,83",WhatsApp,Sao Paulo
+1151,08/03/2026,Moletom Capuz,Moletons,1,99.9,WhatsApp,Sao Paulo
+1152,2026-03-22,Shorts Sarja,Shorts,2,"119,8",Mercado Livre,Santos
+1153,2026-03-24,Tenis Casual Branco,Calcados,1,134.91,WhatsApp,Campinas
+1154,18/03/2026,Moletom Capuz,Moletons,1,89.91,Loja Fisica,Sorocaba
+1155,17-03-2026, Vestido Floral ,vestido,2,"179,8",Loja Fisica,Ribeirao Preto
+1156,23-03-2026,Vestido Longo Festa,Vestidos,1,189.9,Instagram,Campinas
+1157,2026-03-08,Jaqueta Jeans,Jaquetas,1,159.9,Site,Sao Paulo
+1158,2026-04-01, Vestido Longo Festa ,Vestidos,1,"151,92",WhatsApp,Campinas
+1159,25-04-2026,Blusa de Frio Trico,Blusas,2,"143,82",Mercado Livre,Sao Paulo
+1160,24-04-2026,Calca Jeans Skinny,CALCAS,2,"233,82",Instagram,Sorocaba
+1161,03/04/2026,Sandalia Rasteira,Calçados,2,118.83,Mercado Livre,Sao Paulo
+1162,01-04-2026,Vestido Floral,vestido,1,89.9,Mercado Livre,Santos
+1163,17-04-2026,Vestido Longo Festa,Vestidos,2,322.83,Mercado Livre,Sao Paulo
+1164,24/04/2026,Vestido Longo Festa,vestido,1,189.9,WhatsApp,Campinas
+1165,05/04/2026,Blusa de Frio Trico,Blusas,1,67.92,WhatsApp,Campinas
+1166,26/04/2026,Moletom Capuz,Moletons,1,"79,92",Site,Sao Paulo
+1167,10-04-2026, Camiseta Basica Branca ,camisetas,2,67.83,Site,Sorocaba
+1168,2026-04-11,Camiseta Basica Branca,Camiseta,1,39.9,Site,Santos
+1169,2026-04-23,Calca Jeans Skinny,Calça,1,"110,42",WhatsApp,Sao Paulo
+1170,2026-04-10,Calca Jeans Skinny,CALCAS,1,129.9,WhatsApp,Sorocaba
+1171,2026-04-12,Blusa de Frio Trico,Blusas,1,"63,92",WhatsApp,Ribeirao Preto
+1172,22-04-2026,Camiseta Basica Branca,Camisetas,2,"79,8",Mercado Livre,Campinas
+1173,05/04/2026,Moletom Capuz,Moletons,1,79.92,WhatsApp,Sorocaba
+1174,2026-04-12,Sandalia Rasteira,Calçados,2,139.8,Mercado Livre,Campinas
+1175,01-04-2026,Calca Jeans Reta,Calcas,1,"107,91",Mercado Livre,Santos
+1176,07-04-2026, Blusa de Frio Trico ,Blusas,1,63.92,Site,Campinas
+1177,03-04-2026,Blusa de Frio Trico,Blusas,1,"63,92",WhatsApp,Sao Paulo
+1178,23-04-2026,Calca Jeans Skinny,CALCAS,3,389.7,WhatsApp,Ribeirao Preto
+1179,2026-04-01,Calca Jeans Reta,Calça,2,203.83,WhatsApp,Santos
+1180,2026-04-10,Camiseta Estampada,Camisetas,3,119.76,Site,Ribeirao Preto
+1181,21/04/2026, Calca Jeans Skinny ,Calça,2,233.82,Mercado Livre,Sorocaba
+1182,25/04/2026,Tenis Casual Branco,Calcados,2,254.83,Instagram,Sao Paulo
+1183,12-04-2026,Blusa de Frio Trico,Blusas,1,79.9,WhatsApp,Campinas
+1184,17-04-2026,Vestido Floral,Vestidos,1,76.42,Mercado Livre,Campinas
+1185,27/04/2026,Vestido Longo Festa,Vestidos,1,189.9,Mercado Livre,Sorocaba
+1186,16-04-2026,Sandalia Rasteira,Calcados,2,139.8,WhatsApp,Santos
+1187,23/04/2026,Moletom Capuz,Moletons,1,89.91,Site,Santos
+1188,2026-04-24,Blusa de Frio Trico,Blusas,2,159.8,WhatsApp,Ribeirao Preto
+1189,08/04/2026,Vestido Floral,vestido,1,89.9,WhatsApp,Santos
+1190,19-04-2026,Calca Jeans Skinny,Calça,1,129.9,Loja Fisica,Santos
+1191,2026-04-03,Moletom Capuz,Moletons,2,"179,82",Loja Fisica,Campinas
+1192,10-04-2026,Tenis Casual Branco,Calçados,1,149.9,Site,Campinas
+1193,13/04/2026,Vestido Longo Festa,Vestidos,2,"322,83",Loja Fisica,Sorocaba
+1194,27-04-2026,Shorts Sarja,Shorts,3,152.74,Instagram,Campinas
+1195,25/04/2026,Vestido Longo Festa,vestido,1,"161,41",Mercado Livre,Santos
+1196,2026-04-17,Vestido Longo Festa,vestido,1,161.41,Mercado Livre,Campinas
+1197,2026-04-19,Tenis Casual Branco,Calçados,2,"254,83",Mercado Livre,Santos
+1198,14-05-2026,Vestido Longo Festa,Vestidos,1,151.92,Instagram,Ribeirao Preto
+1199,24/05/2026,Tenis Casual Branco,Calcados,2,269.82,Loja Fisica,Ribeirao Preto
+1200,08/05/2026, Calca Jeans Skinny ,CALCAS,2,207.84,Instagram,Campinas
+1201,14-05-2026,Blusa de Frio Trico,Blusas,2,143.82,Instagram,Campinas
+1202,11/05/2026,Moletom Capuz,moletom,2,169.83,WhatsApp,Ribeirao Preto
+1203,2026-05-20,Sandalia Rasteira,Calçados,1,69.9,WhatsApp,Ribeirao Preto
+1204,23-05-2026,Vestido Floral,Vestidos,2,179.8,Site,Sorocaba
+1205,19-05-2026,Vestido Floral,Vestidos,2,161.82,Site,Sorocaba
+1206,2026-05-12,Vestido Floral,Vestidos,3,269.7,Site,Campinas
+1207,05/05/2026,Blusa de Frio Trico,Blusas,2,127.84,Mercado Livre,Campinas
+1208,02/05/2026,Sandalia Rasteira,Calcados,2,"139,8",Site,Sao Paulo
+1209,2026-05-21,Calca Jeans Skinny,Calça,2,207.84,Loja Fisica,Sorocaba
+1210,19/05/2026,Camiseta Estampada,Camiseta,2,79.84,Instagram,Campinas
+1211,2026-05-26, Camiseta Basica Branca ,camisetas,1,31.92,WhatsApp,Sao Paulo
+1212,15-05-2026,Vestido Longo Festa,vestido,2,322.83,Site,Campinas
+1213,06-05-2026, Camiseta Estampada ,camisetas,2,79.84,WhatsApp,Campinas
+1214,06-05-2026,Sandalia Rasteira,Calcados,3,188.73,Site,Ribeirao Preto
+1215,11/05/2026,Calca Jeans Skinny,Calça,1,"129,9",Site,Campinas
+1216,09-05-2026,Tenis Casual Branco,Calcados,1,119.92,Loja Fisica,Sao Paulo
+1217,23/05/2026,Sandalia Rasteira,Calçados,3,209.7,WhatsApp,Ribeirao Preto
+1218,14-05-2026,Moletom Capuz,moletom,2,179.82,Mercado Livre,Campinas
+1219,15-05-2026, Camiseta Estampada ,Camiseta,3,149.7,Instagram,Ribeirao Preto
+1220,18/05/2026, Calca Jeans Reta ,CALCAS,1,"119,9",Mercado Livre,Santos
+1221,15/05/2026,Camiseta Estampada,Camiseta,2,"99,8",Mercado Livre,Santos
+1222,2026-05-13, Vestido Floral ,Vestidos,1,71.92,Loja Fisica,Ribeirao Preto
+1223,2026-05-03,Shorts Sarja,Shorts,1,59.9,Site,Campinas
+1224,2026-05-12,Sandalia Rasteira,Calçados,2,125.82,Site,Sao Paulo
+1225,04/05/2026,Sandalia Rasteira,Calçados,2,"125,82",,Campinas
+1226,15-05-2026,Camiseta Basica Branca,camisetas,3,"101,74",Site,Ribeirao Preto
+1227,07-05-2026,Calca Jeans Skinny,Calça,1,129.9,,Ribeirao Preto
+1228,04-05-2026,Calca Jeans Reta,Calcas,1,"107,91",Mercado Livre,Sao Paulo
+1229,25/05/2026,Shorts Sarja,Shorts,1,50.91,WhatsApp,Campinas
+1230,2026-05-08,Tenis Casual Branco,Calçados,1,"119,92",Mercado Livre,Campinas
+1231,21-05-2026,Tenis Casual Branco,Calcados,2,254.83,Site,Sao Paulo
+1232,2026-05-23,Shorts Sarja,Shorts,2,119.8,WhatsApp,Santos
+1233,28-05-2026,Calca Jeans Reta,Calça,1,107.91,Instagram,Ribeirao Preto
+1234,09/05/2026,Jaqueta Jeans,Jaquetas,1,"127,92",Instagram,Santos
+1235,2026-05-09,Calca Jeans Reta,Calcas,3,"305,75",Mercado Livre,Sao Paulo
+1236,16/05/2026,Blusa de Frio Trico,Blusas,1,79.9,Instagram,Campinas
+1237,23-05-2026,Moletom Capuz,Moletons,3,299.7,Site,Campinas
+1238,2026-05-10, Shorts Sarja ,Shorts,1,50.91,Site,Santos
+1239,2026-05-12,Vestido Longo Festa,Vestidos,2,"379,8",Mercado Livre,Campinas
+1240,10/05/2026,Tenis Casual Branco,Calçados,1,"149,9",Loja Fisica,Santos
+1241,2026-05-09,Sandalia Rasteira,Calçados,3,167.76,Site,Santos
+1242,06-05-2026,Blusa de Frio Trico,Blusas,3,"239,7",Mercado Livre,Sao Paulo
+1243,14/05/2026, Camiseta Basica Branca ,Camisetas,3,119.7,Instagram,Campinas
+1244,2026-05-22,Tenis Casual Branco,Calçados,1,"149,9",Mercado Livre,Ribeirao Preto
+1245,01-05-2026, Shorts Sarja ,Shorts,3,"143,76",Site,Campinas
+1246,2026-05-17,Calca Jeans Reta,CALCAS,1,119.9,Site,Sao Paulo
+1247,10-05-2026,Blusa de Frio Trico,Blusas,1,63.92,Instagram,Sao Paulo
+1248,23/05/2026,Sandalia Rasteira,Calcados,1,62.91,Site,Sorocaba
+1249,08/05/2026, Shorts Sarja ,Shorts,3,"152,74",Site,Sorocaba
+1250,2026-05-06,Shorts Sarja,Shorts,1,59.9,Mercado Livre,Campinas
+1251,06-05-2026,Camiseta Estampada,camisetas,1,42.41,Site,Ribeirao Preto
+1252,17-05-2026,Blusa de Frio Trico,Blusas,1,"79,9",Instagram,Santos
+1253,2026-05-25,Tenis Casual Branco,Calçados,1,119.92,WhatsApp,Santos
+1254,22-05-2026,Jaqueta Jeans,Jaquetas,3,"431,73",Instagram,Ribeirao Preto
+1255,13-05-2026,Vestido Floral,Vestidos,3,"269,7",Site,Sorocaba
+1256,04/06/2026,Vestido Longo Festa,vestido,1,189.9,Site,Santos
+1257,18/06/2026, Camiseta Estampada ,camisetas,2,84.83,WhatsApp,Santos
+1258,19-06-2026, Blusa de Frio Trico ,Blusas,1,63.92,Site,Campinas
+1259,2026-06-14,Camiseta Estampada,Camisetas,2,99.8,Site,Sao Paulo
+1260,15/06/2026,Moletom Capuz,Moletons,1,99.9,Instagram,Santos
+1261,2026-06-11,Vestido Longo Festa,vestido,3,484.25,Loja Fisica,Sorocaba
+1262,2026-06-13,Vestido Longo Festa,Vestidos,1,151.92,Site,Ribeirao Preto
+1263,04-06-2026,Jaqueta Jeans,Jaquetas,1,135.91,Mercado Livre,Campinas
+1264,2026-06-15, Moletom Capuz ,Moletons,3,299.7,Site,Santos
+1265,2026-06-14,Calca Jeans Skinny,CALCAS,1,116.91,Mercado Livre,Santos
+1266,18/06/2026,Blusa de Frio Trico,Blusas,1,"63,92",Mercado Livre,Ribeirao Preto
+1267,06-06-2026,Sandalia Rasteira,Calçados,2,139.8,Mercado Livre,Santos
+1268,2026-06-04,Camiseta Estampada,Camisetas,1,42.41,Mercado Livre,Ribeirao Preto
+1269,25-06-2026,Jaqueta Jeans,Jaquetas,2,"255,84",Mercado Livre,Campinas
+1270,04-06-2026,Jaqueta Jeans,Jaquetas,1,"159,9",WhatsApp,Sorocaba
+1271,15-06-2026,Moletom Capuz,Moletons,3,269.73,WhatsApp,Sao Paulo
+1272,22/06/2026,Vestido Longo Festa,Vestidos,3,569.7,Mercado Livre,Campinas
+1273,2026-06-26,Moletom Capuz,Moletons,3,299.7,Loja Fisica,Santos
+1274,13/06/2026,Moletom Capuz,moletom,3,299.7,Loja Fisica,Sorocaba
+1275,2026-06-06,Camiseta Estampada,Camiseta,1,49.9,Site,Sao Paulo
+1276,2026-06-20,Sandalia Rasteira,Calçados,2,125.82,Mercado Livre,Sao Paulo
+1277,20-06-2026, Sandalia Rasteira ,Calçados,1,55.92,Loja Fisica,Sorocaba
+1278,2026-06-17,Blusa de Frio Trico,Blusas,2,"135,83",Loja Fisica,Ribeirao Preto
+1279,18/06/2026,Blusa de Frio Trico,Blusas,2,159.8,Loja Fisica,Campinas
+1280,16/06/2026,Vestido Longo Festa,Vestidos,1,170.91,Mercado Livre,Ribeirao Preto
+1281,16/06/2026,Blusa de Frio Trico,Blusas,1,"67,92",Instagram,Campinas
+1282,19-06-2026,Calca Jeans Skinny,Calça,2,"220,83",Mercado Livre,Sao Paulo
+1283,25-06-2026, Vestido Longo Festa ,Vestidos,2,322.83,Loja Fisica,Santos
+1284,2026-06-15,Vestido Floral,Vestidos,1,"89,9",Site,Sao Paulo
+1285,28-06-2026,Tenis Casual Branco,Calçados,2,239.84,Site,Campinas
+1286,12-06-2026,Camiseta Basica Branca,Camiseta,1,33.91,Mercado Livre,Campinas
+1287,2026-06-05,Vestido Floral,Vestidos,1,89.9,Loja Fisica,Campinas
+1288,16/06/2026,Sandalia Rasteira,Calçados,2,"111,84",WhatsApp,Santos
+1289,17-06-2026,Camiseta Estampada,camisetas,1,39.92,,Santos
+1290,2026-06-24,Blusa de Frio Trico,Blusas,3,191.76,WhatsApp,Sao Paulo
+1291,2026-06-09, Calca Jeans Reta ,Calça,1,119.9,Mercado Livre,Ribeirao Preto
+1292,02/06/2026,Sandalia Rasteira,Calcados,3,"188,73",Instagram,Sao Paulo
+1293,23/06/2026, Jaqueta Jeans ,Jaquetas,3,479.7,Loja Fisica,Sorocaba
+1294,2026-06-02,Sandalia Rasteira,Calcados,3,209.7,,Santos
+1295,05-06-2026, Moletom Capuz ,Moletons,1,84.92,Site,Sao Paulo
+1296,16/06/2026, Jaqueta Jeans ,Jaquetas,1,143.91,Instagram,Sao Paulo
+1297,21-06-2026, Jaqueta Jeans ,Jaquetas,1,159.9,Mercado Livre,Ribeirao Preto
+1298,21-06-2026,Blusa de Frio Trico,Blusas,1,"71,91",Mercado Livre,Santos
+1299,2026-06-24,Camiseta Estampada,Camiseta,1,44.91,WhatsApp,Campinas
+1300,25-06-2026,Tenis Casual Branco,Calçados,1,119.92,WhatsApp,Campinas
+1301,26/06/2026,Vestido Floral,Vestidos,2,161.82,Instagram,Campinas
+1302,11/06/2026,Camiseta Basica Branca,camisetas,2,"67,83",Site,Sorocaba
+1303,19/06/2026,Camiseta Estampada,Camisetas,1,49.9,Loja Fisica,Sao Paulo
+1304,14-06-2026,Vestido Floral,vestido,2,"179,8",Mercado Livre,Ribeirao Preto
+1305,26/06/2026,Shorts Sarja,Shorts,2,119.8,Site,Ribeirao Preto
+1306,2026-06-23, Camiseta Estampada ,camisetas,3,149.7,Instagram,Campinas
+1307,10-06-2026, Tenis Casual Branco ,Calcados,3,"359,76",,Sao Paulo
+1308,17-06-2026, Moletom Capuz ,moletom,3,299.7,Loja Fisica,Sorocaba
+1309,2026-06-11,Camiseta Estampada,Camisetas,1,42.41,Instagram,Sorocaba
+1310,2026-06-02,Moletom Capuz,moletom,2,"199,8",WhatsApp,Campinas
+1311,08-06-2026,Blusa de Frio Trico,Blusas,2,159.8,Instagram,Sao Paulo
+1312,28/06/2026,Calca Jeans Skinny,Calcas,2,207.84,Site,Campinas
+1313,2026-06-19,Vestido Floral,Vestidos,1,76.42,,Campinas
+1314,2026-06-15,Jaqueta Jeans,Jaquetas,1,159.9,Instagram,Ribeirao Preto
+1315,2026-06-15,Vestido Floral,Vestidos,2,"161,82",,Ribeirao Preto
+1316,08-06-2026, Jaqueta Jeans ,Jaquetas,1,127.92,Instagram,Sorocaba
+1317,04/06/2026,Blusa de Frio Trico,Blusas,2,159.8,Site,Santos
+1318,02/06/2026,Vestido Floral,Vestidos,2,"161,82",WhatsApp,Santos
+1319,03-07-2026,Sandalia Rasteira,Calçados,2,"139,8",Site,Campinas
+1320,2026-07-11, Jaqueta Jeans ,Jaquetas,1,159.9,Instagram,Campinas
+1321,2026-07-15,Camiseta Estampada,Camisetas,1,44.91,Instagram,Ribeirao Preto
+1322,28/07/2026, Moletom Capuz ,moletom,1,99.9,WhatsApp,Ribeirao Preto
+1323,2026-07-08,Camiseta Estampada,Camiseta,2,84.83,,Sorocaba
+1324,18-07-2026, Jaqueta Jeans ,Jaquetas,2,319.8,Instagram,Santos
+1325,05/07/2026,Camiseta Basica Branca,Camisetas,2,79.8,Instagram,Ribeirao Preto
+1326,2026-07-21, Camiseta Estampada ,Camisetas,1,49.9,WhatsApp,Sao Paulo
+1327,27-07-2026,Tenis Casual Branco,Calçados,2,"269,82",Instagram,Santos
+1328,2026-07-09,Calca Jeans Skinny,Calça,1,129.9,Mercado Livre,Ribeirao Preto
+1329,02/07/2026,Shorts Sarja,Shorts,1,53.91,Loja Fisica,Santos
+1330,13-07-2026,Sandalia Rasteira,Calcados,1,62.91,Mercado Livre,Santos
+1331,2026-07-01, Vestido Floral ,Vestidos,2,179.8,Instagram,Sorocaba
+1332,06/07/2026,Tenis Casual Branco,Calcados,1,119.92,Loja Fisica,Sorocaba
+1333,2026-07-28,Calca Jeans Reta,CALCAS,1,119.9,Loja Fisica,Campinas
+1334,23-07-2026,Tenis Casual Branco,Calcados,1,"127,42",Mercado Livre,Campinas
+1335,2026-07-06,Moletom Capuz,moletom,1,"99,9",Instagram,Campinas
+1336,26/07/2026, Vestido Longo Festa ,Vestidos,1,"151,92",Loja Fisica,Sorocaba
+1337,28-07-2026,Calca Jeans Skinny,Calcas,1,129.9,WhatsApp,Santos
+1338,14-07-2026,Calca Jeans Skinny,CALCAS,2,207.84,WhatsApp,Campinas
+1339,08-07-2026,Tenis Casual Branco,Calçados,2,"299,8",Site,Sorocaba
+1340,2026-07-19,Camiseta Basica Branca,Camiseta,2,79.8,Loja Fisica,Ribeirao Preto
+1341,16/07/2026,Sandalia Rasteira,Calcados,1,55.92,Instagram,Campinas
+1342,22-07-2026,Camiseta Estampada,Camiseta,3,"149,7",Site,Sao Paulo
+1343,24/07/2026,Vestido Floral,Vestidos,1,80.91,Site,Santos
+1344,2026-07-18,Jaqueta Jeans,Jaquetas,1,"143,91",Mercado Livre,Campinas
+1345,2026-07-11,Vestido Floral,Vestidos,1,"89,9",WhatsApp,Campinas
+1346,20-07-2026,Camiseta Estampada,camisetas,2,"79,84",Instagram,Santos
+1347,2026-07-04,Calca Jeans Skinny,Calcas,1,129.9,Site,Ribeirao Preto
+1348,08/07/2026,Vestido Floral,vestido,1,"80,91",Mercado Livre,Ribeirao Preto
+1349,10-07-2026, Jaqueta Jeans ,Jaquetas,3,"407,75",Site,Campinas
+1350,28/07/2026,Camiseta Estampada,camisetas,1,"44,91",Site,Santos
+1351,2026-07-12,Jaqueta Jeans,Jaquetas,1,159.9,Site,Sao Paulo
+1352,05-07-2026,Vestido Floral,Vestidos,3,269.7,Instagram,Sorocaba
+1353,2026-07-02,Calca Jeans Reta,CALCAS,2,"215,82",Mercado Livre,Santos
+1354,17-07-2026, Jaqueta Jeans ,Jaquetas,2,271.83,Mercado Livre,Campinas
+1355,26/07/2026,Calca Jeans Skinny,Calcas,1,129.9,Site,Sao Paulo
+1356,27-07-2026,Sandalia Rasteira,Calcados,1,69.9,Instagram,Sao Paulo
+1357,28/07/2026,Vestido Floral,vestido,3,"229,25",Mercado Livre,Ribeirao Preto
+1358,04-07-2026,Tenis Casual Branco,Calcados,1,"149,9",Mercado Livre,Sorocaba
+1359,02/07/2026,Tenis Casual Branco,Calçados,1,134.91,,Ribeirao Preto
+1360,02-07-2026,Vestido Longo Festa,Vestidos,2,379.8,WhatsApp,Sao Paulo
+1361,28/07/2026,Moletom Capuz,Moletons,1,99.9,Site,Sorocaba

@@ -1,0 +1,54 @@
+{
+  "resumo": {
+    "receita_total": 55421.95,
+    "pedidos_total": 362,
+    "ticket_medio": 153.1,
+    "registros_descartados": 0
+  },
+  "por_categoria": {
+    "Vestidos": 12482.84,
+    "Calçados": 10614.95,
+    "Calças": 8913.0,
+    "Jaquetas": 7395.37,
+    "Moletons": 5674.33,
+    "Blusas": 4138.83,
+    "Camisetas": 3854.57,
+    "Shorts": 2348.06
+  },
+  "por_canal": {
+    "Mercado Livre": 12194.69,
+    "Site": 11621.47,
+    "Instagram": 10934.59,
+    "WhatsApp": 9791.64,
+    "Loja Fisica": 8388.91,
+    "Não informado": 2490.65
+  },
+  "por_mes": {
+    "2026-01": 5662.99,
+    "2026-02": 9998.99,
+    "2026-03": 8277.57,
+    "2026-04": 5886.51,
+    "2026-05": 8805.94,
+    "2026-06": 10403.91,
+    "2026-07": 6386.04
+  },
+  "top_produtos": {
+    "Jaqueta Jeans": 7395.37,
+    "Vestido Longo Festa": 7187.71,
+    "Tenis Casual Branco": 6700.54,
+    "Calca Jeans Skinny": 6287.18,
+    "Moletom Capuz": 5674.33,
+    "Vestido Floral": 5295.13,
+    "Blusa de Frio Trico": 4138.83,
+    "Sandalia Rasteira": 3914.41,
+    "Calca Jeans Reta": 2625.82,
+    "Camiseta Estampada": 2539.88
+  },
+  "por_cidade": {
+    "Campinas": 14184.71,
+    "Sorocaba": 10755.16,
+    "Santos": 10424.69,
+    "Sao Paulo": 10168.6,
+    "Ribeirao Preto": 9888.79
+  }
+}

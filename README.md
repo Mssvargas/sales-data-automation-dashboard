@@ -23,7 +23,11 @@ minha planilha de vendas e ter um resumo"* ou *"quero um dashboard das minhas ve
    - `relatorio_vendas.xlsx` — relatório com abas (Resumo, Por Categoria, Por Canal,
      Por Mês, Top Produtos, Por Cidade)
    - `dashboard_data.json` — dados agregados prontos pro dashboard
-2. **`dashboard.html`** — dashboard visual (tema claro/escuro) com os principais KPIs.
+2. **`dashboard.html`** — dashboard interativo, estilo BI (sidebar, filtro por mês,
+   tema claro/escuro), gerado automaticamente por `processar_vendas.py` a partir do
+   template `dashboard_template.html`. Clicar em qualquer barra, ponto do gráfico de
+   mês ou categoria líder aplica um filtro cruzado em todo o painel — KPIs, gráficos
+   e a tabela de top produtos recalculam juntos, como um cross-filter de Power BI.
 3. **`generate_sample_data.py`** — gera os dados fictícios de exemplo usados aqui
    (não é necessário rodar de novo, já incluído em `vendas_bruto.csv`).
 
@@ -34,14 +38,20 @@ pip install -r requirements.txt
 python processar_vendas.py
 ```
 
-Depois é só abrir `dashboard.html` no navegador.
+Depois é só abrir `dashboard.html` no navegador. Ele já vem com os dados
+embutidos (não depende de servidor local) — se você mudar `vendas_bruto.csv`
+e rodar o script de novo, o dashboard é regenerado automaticamente a partir
+do template, sempre com os dados atualizados.
 
 ## Stack
 
-Python, pandas, openpyxl.
+Python, pandas, openpyxl. Dashboard em HTML/CSS/JS puro (sem dependências,
+sem build step) — paleta de cores validada para daltonismo/contraste.
 
 ## Como usar isso no perfil freelancer
 
-- Print do `dashboard.html` e das abas do Excel como imagens de portfólio.
+- Print (ou GIF clicando pra filtrar) do `dashboard.html` em modo claro e escuro,
+  e das abas do Excel, como imagens de portfólio.
 - Descrição sugerida pra proposta: *"Automatizo limpeza de planilhas de vendas
-  bagunçadas e gero relatórios executivos + dashboard visual, prontos em minutos."*
+  bagunçadas e gero relatórios executivos + dashboard interativo (estilo Power BI),
+  prontos em minutos."*

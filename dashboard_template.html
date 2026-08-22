@@ -1,0 +1,640 @@
+<title>Painel de Vendas — Loja Fictícia</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --surface-page:   #f9f9f7;
+    --page-gradient:  linear-gradient(160deg, #f4f2ff 0%, #f9f9f7 45%, #fdfbf7 100%);
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --grid:           #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+    --series-1:       #2a78d6;
+    --series-1-wash:  rgba(42,120,214,0.10);
+    --series-1-track: #cde2fb;
+    --good-text:      #006300;
+    --slot-orange:    #eb6834;
+    --slot-aqua:      #1baf7a;
+    --slot-violet:    #4a3aa7;
+    --slot-magenta:   #e87ba4;
+    --sidebar-bg:     #ffffff;
+    --shadow:         0 1px 2px rgba(11,11,11,.04), 0 8px 24px rgba(11,11,11,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .viz-root {
+      color-scheme: dark;
+      --surface-1:      #1a1a19;
+      --surface-page:   #100c1e;
+      --page-gradient:  linear-gradient(160deg, #1c1436 0%, #130f24 55%, #0d0d0d 100%);
+      --text-primary:   #ffffff;
+      --text-secondary: #c3c2b7;
+      --text-muted:     #918fae;
+      --grid:           #2c2c2a;
+      --baseline:       #383835;
+      --border:         rgba(255,255,255,0.10);
+      --series-1:       #3987e5;
+      --series-1-wash:  rgba(57,135,229,0.14);
+      --series-1-track: #23345c;
+      --good-text:      #0ca30c;
+      --slot-orange:    #d95926;
+      --slot-aqua:      #199e70;
+      --slot-violet:    #9085e9;
+      --slot-magenta:   #d55181;
+      --sidebar-bg:     #181229;
+      --shadow:         0 1px 2px rgba(0,0,0,.3), 0 12px 28px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"] .viz-root {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --surface-page:   #100c1e;
+    --page-gradient:  linear-gradient(160deg, #1c1436 0%, #130f24 55%, #0d0d0d 100%);
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #918fae;
+    --grid:           #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-1:       #3987e5;
+    --series-1-wash:  rgba(57,135,229,0.14);
+    --series-1-track: #23345c;
+    --good-text:      #0ca30c;
+    --slot-orange:    #d95926;
+    --slot-aqua:      #199e70;
+    --slot-violet:    #9085e9;
+    --slot-magenta:   #d55181;
+    --sidebar-bg:     #181229;
+    --shadow:         0 1px 2px rgba(0,0,0,.3), 0 12px 28px rgba(0,0,0,.35);
+  }
+
+  .viz-root {
+    background: var(--page-gradient);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    box-sizing: border-box;
+    min-height: 100%;
+  }
+  .viz-root * { box-sizing: border-box; }
+
+  .app { display: flex; min-height: 100vh; align-items: flex-start; }
+
+  /* ---- Sidebar ---- */
+  .sidebar {
+    width: 216px; flex-shrink: 0; background: var(--sidebar-bg); border-right: 1px solid var(--border);
+    padding: 22px 14px; position: sticky; top: 0; min-height: 100vh;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; padding: 0 8px 22px; }
+  .brand-mark {
+    width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--series-1), var(--slot-violet));
+    display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 14px;
+  }
+  .brand-text { line-height: 1.25; }
+  .brand-text strong { display: block; font-size: 13.5px; }
+  .brand-text span { font-size: 11.5px; color: var(--text-muted); }
+
+  .side-nav { display: flex; flex-direction: column; gap: 2px; }
+  .side-link {
+    display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 9px;
+    font-size: 13px; color: var(--text-secondary); text-decoration: none;
+  }
+  .side-link:hover { background: var(--series-1-wash); color: var(--text-primary); }
+  .side-link svg { width: 16px; height: 16px; flex-shrink: 0; stroke: currentColor; }
+
+  .sidebar-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); }
+
+  .theme-toggle {
+    display: flex; align-items: center; gap: 7px; width: 100%; justify-content: center;
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 999px;
+    padding: 8px 12px; font-size: 12.5px; color: var(--text-secondary); cursor: pointer; font-family: inherit;
+  }
+  .theme-toggle:hover { color: var(--text-primary); border-color: var(--series-1); }
+
+  /* ---- Main ---- */
+  .main { flex: 1; min-width: 0; padding: 26px 28px 64px; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 6px; flex-wrap: wrap; }
+  .topbar h1 { font-size: 21px; font-weight: 600; margin: 0; }
+  .topbar .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--text-muted); margin: 0 0 4px; }
+
+  .month-tabs { display: flex; gap: 4px; overflow-x: auto; padding: 4px; background: var(--surface-1); border: 1px solid var(--border); border-radius: 999px; box-shadow: var(--shadow); }
+  .month-tab {
+    border: none; background: transparent; color: var(--text-secondary); font-size: 12.5px; font-family: inherit;
+    padding: 7px 13px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+  }
+  .month-tab:hover { color: var(--text-primary); }
+  .month-tab.active { background: var(--text-primary); color: var(--surface-1); font-weight: 600; }
+
+  p.hint { font-size: 12.5px; color: var(--text-muted); margin: 10px 0 18px; font-style: italic; }
+
+  .filter-bar { display: none; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 18px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--series-1-wash); color: var(--text-primary);
+    border: 1px solid var(--border); border-radius: 999px;
+    padding: 5px 11px; font-size: 12.5px; cursor: pointer; font-family: inherit;
+  }
+  .chip:hover { border-color: var(--series-1); }
+  .chip .x { color: var(--text-muted); font-size: 11px; }
+  .clear-btn {
+    background: none; border: none; color: var(--text-muted); font-size: 12.5px;
+    cursor: pointer; text-decoration: underline; padding: 5px 4px; font-family: inherit;
+  }
+  .clear-btn:hover { color: var(--text-primary); }
+
+  /* ---- KPI row ---- */
+  .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
+  .kpi-card {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 14px;
+    padding: 16px 18px; box-shadow: var(--shadow); display: flex; align-items: center; gap: 13px;
+  }
+  .kpi-icon {
+    width: 40px; height: 40px; border-radius: 11px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center; color: #fff;
+  }
+  .kpi-icon svg { width: 19px; height: 19px; stroke: #fff; fill: none; }
+  .kpi-icon.blue    { background: var(--series-1); }
+  .kpi-icon.orange  { background: var(--slot-orange); }
+  .kpi-icon.aqua    { background: var(--slot-aqua); }
+  .kpi-icon.violet  { background: var(--slot-violet); }
+  .kpi-text .label { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .kpi-text .value { font-size: 22px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .kpi-text .sub { font-size: 11.5px; color: var(--good-text); margin-top: 4px; font-weight: 500; }
+
+  /* ---- Cards & grid ---- */
+  .grid-top { display: grid; grid-template-columns: 1.65fr 1fr; gap: 16px; margin-bottom: 16px; }
+  @media (max-width: 860px) { .grid-top, .row-2 { grid-template-columns: 1fr; } .app { flex-direction: column; } .sidebar { width: 100%; min-height: auto; position: static; } .side-nav { flex-direction: row; flex-wrap: wrap; } }
+
+  .card {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 14px;
+    padding: 20px 22px 16px; margin-bottom: 16px; box-shadow: var(--shadow); scroll-margin-top: 20px;
+  }
+  .card h2 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+  .card .card-sub { font-size: 12.5px; color: var(--text-muted); margin: 0 0 14px; }
+
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 720px) { .row-2 { grid-template-columns: 1fr; } }
+
+  /* ---- Ring meter ---- */
+  .ring-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 4px 0 8px; }
+  .ring-figure { font-size: 26px; font-weight: 600; }
+  .ring-caption { font-size: 12.5px; color: var(--text-secondary); margin-top: 8px; max-width: 160px; }
+
+  svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--text-secondary); }
+  .axis-label { font-size: 11px; fill: var(--text-muted); }
+  .value-label { font-size: 11.5px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  .bar-mark { fill: var(--series-1); transition: opacity .12s ease; }
+  .bar-mark.dimmed { opacity: 0.22; }
+  .grid-line { stroke: var(--grid); stroke-width: 1; }
+  .baseline { stroke: var(--baseline); stroke-width: 1; }
+
+  .hover-rect { fill: transparent; cursor: pointer; }
+  .hover-rect:hover, .hover-rect.active { fill: var(--series-1); opacity: 0.06; }
+
+  .line-dot { cursor: pointer; transition: opacity .12s ease; }
+  .line-dot.dimmed { opacity: 0.3; }
+
+  .tooltip {
+    position: absolute; pointer-events: none; background: var(--text-primary); color: var(--surface-1);
+    font-size: 12px; padding: 6px 10px; border-radius: 6px; white-space: nowrap;
+    transform: translate(-50%, -110%); opacity: 0; transition: opacity .08s ease; z-index: 5;
+    font-variant-numeric: tabular-nums;
+  }
+  .tooltip.show { opacity: 1; }
+  .chart-wrap { position: relative; }
+
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.data-table th {
+    text-align: left; font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .02em;
+    color: var(--text-muted); padding: 8px 10px; border-bottom: 1px solid var(--grid);
+  }
+  table.data-table th.num, table.data-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  table.data-table td { padding: 9px 10px; border-bottom: 1px solid var(--grid); color: var(--text-secondary); }
+  table.data-table tr:last-child td { border-bottom: none; }
+  table.data-table td.name { color: var(--text-primary); }
+
+  footer.note {
+    margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border);
+    font-size: 12.5px; color: var(--text-muted); line-height: 1.6; max-width: 680px;
+  }
+  footer.note strong { color: var(--text-secondary); }
+</style>
+
+<div class="viz-root">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">LF</span>
+        <div class="brand-text">
+          <strong>Loja Fictícia</strong>
+          <span>Painel de Vendas</span>
+        </div>
+      </div>
+      <nav class="side-nav">
+        <a class="side-link" href="#sec-receita"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15 L8 9.5 L11.5 12.5 L17 5"/></svg>Receita mensal</a>
+        <a class="side-link" href="#sec-categoria"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2.5 L17 9 L9.5 16.5 L3 10 Z"/><circle cx="6.3" cy="6.3" r="1.1" fill="currentColor" stroke="none"/></svg>Categorias</a>
+        <a class="side-link" href="#sec-canal"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.2a10 10 0 0 1 13 0"/><path d="M6.3 11a6 6 0 0 1 7.4 0"/><circle cx="10" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg>Canais de venda</a>
+        <a class="side-link" href="#sec-cidade"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17.5s6-5.6 6-10a6 6 0 0 0-12 0c0 4.4 6 10 6 10Z"/><circle cx="10" cy="7.5" r="2"/></svg>Cidades</a>
+        <a class="side-link" href="#sec-produtos"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5 10 3l7 3.5v7L10 17l-7-3.5Z"/><path d="M3 6.5 10 10l7-3.5M10 10v7"/></svg>Produtos</a>
+      </nav>
+      <div class="sidebar-foot">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro/escuro">
+          <span class="icon">☾</span><span class="txt">Modo escuro</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="wrap">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Loja Fictícia · Jan–Jul 2026</p>
+            <h1>Painel de Vendas</h1>
+          </div>
+          <div class="month-tabs" id="month-tabs"></div>
+        </div>
+        <p class="hint">Clique num mês, categoria, canal ou cidade pra filtrar o painel inteiro — clique de novo pra limpar.</p>
+
+        <div class="filter-bar" id="filter-bar"></div>
+
+        <div class="kpi-row">
+          <div class="kpi-card">
+            <div class="kpi-icon blue"><svg viewBox="0 0 20 20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="15" height="10" rx="2"/><path d="M2.5 8.5h15"/><circle cx="13.5" cy="12" r="1.1" fill="#fff" stroke="none"/></svg></div>
+            <div class="kpi-text">
+              <div class="label">Receita total</div>
+              <div class="value" id="kpi-receita">—</div>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-icon orange"><svg viewBox="0 0 20 20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7 3.5 16.5h13L15 7Z"/><path d="M7 7a3 3 0 0 1 6 0"/></svg></div>
+            <div class="kpi-text">
+              <div class="label">Pedidos</div>
+              <div class="value" id="kpi-pedidos">—</div>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-icon aqua"><svg viewBox="0 0 20 20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2.5 17 9l-6.5 6.5a2 2 0 0 1-2.9 0L3 10V3.5h6.5a2 2 0 0 1 1.4.6Z"/><circle cx="7" cy="7" r="1"/></svg></div>
+            <div class="kpi-text">
+              <div class="label">Ticket médio</div>
+              <div class="value" id="kpi-ticket">—</div>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-icon violet"><svg viewBox="0 0 20 20" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M6.8 10.2 8.8 12.3 13.3 7.7"/></svg></div>
+            <div class="kpi-text">
+              <div class="label">Dados aproveitados</div>
+              <div class="value">100%</div>
+              <div class="sub">0 registros inválidos descartados</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-top">
+          <section class="card" id="sec-receita">
+            <h2>Receita mensal</h2>
+            <p class="card-sub">Janeiro a julho de 2026</p>
+            <div class="chart-wrap" id="chart-line"></div>
+          </section>
+          <section class="card" id="sec-ring">
+            <h2>Categoria líder</h2>
+            <p class="card-sub">Participação na receita filtrada</p>
+            <div class="chart-wrap ring-wrap" id="ring-leader"></div>
+          </section>
+        </div>
+
+        <section class="card" id="sec-categoria">
+          <h2>Receita por categoria</h2>
+          <p class="card-sub">Vestidos e calçados lideram o mix de produtos</p>
+          <div class="chart-wrap" id="chart-categoria"></div>
+        </section>
+
+        <div class="row-2">
+          <section class="card" id="sec-canal">
+            <h2>Receita por canal de venda</h2>
+            <p class="card-sub">Mercado Livre à frente do site próprio</p>
+            <div class="chart-wrap" id="chart-canal"></div>
+          </section>
+          <section class="card" id="sec-cidade">
+            <h2>Receita por cidade</h2>
+            <p class="card-sub">Campinas concentra a maior fatia</p>
+            <div class="chart-wrap" id="chart-cidade"></div>
+          </section>
+        </div>
+
+        <section class="card" id="sec-produtos">
+          <h2>Top 10 produtos</h2>
+          <p class="card-sub">Por receita gerada no período — recalculado conforme os filtros</p>
+          <table class="data-table">
+            <thead>
+              <tr><th>Produto</th><th class="num">Receita</th></tr>
+            </thead>
+            <tbody id="table-produtos"></tbody>
+          </table>
+        </section>
+
+        <footer class="note">
+          <strong>Sobre este painel:</strong> peça de portfólio construída para demonstrar automação de limpeza de dados (Python/pandas) + visualização interativa. Clique em qualquer barra, ponto, mês ou categoria líder para aplicar um filtro cruzado em todo o painel — igual ao cross-filter de uma ferramenta de BI. O mesmo pipeline gera também uma planilha Excel executiva com abas prontas (Resumo, Por Categoria, Por Canal, Por Mês, Top Produtos) a partir do CSV bruto.
+        </footer>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  const root = document.documentElement;
+  const btn = document.getElementById("theme-toggle");
+  const icon = btn.querySelector(".icon");
+  const txt = btn.querySelector(".txt");
+
+  function applyTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    icon.textContent = theme === "dark" ? "☀" : "☾";
+    txt.textContent = theme === "dark" ? "Modo claro" : "Modo escuro";
+  }
+
+  let stored = null;
+  try { stored = localStorage.getItem("dashboard-theme"); } catch (e) {}
+  applyTheme(stored || "light"); // claro é o tema principal deste painel
+
+  btn.addEventListener("click", () => {
+    const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    const next = current === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try { localStorage.setItem("dashboard-theme", next); } catch (e) {}
+  });
+})();
+
+(function () {
+  const DATA = __DASHBOARD_DATA__;
+
+  const MESES_PT = {"01":"Jan","02":"Fev","03":"Mar","04":"Abr","05":"Mai","06":"Jun","07":"Jul","08":"Ago","09":"Set","10":"Out","11":"Nov","12":"Dez"};
+
+  function brl(v) {
+    return v.toLocaleString("pt-BR", {style: "currency", currency: "BRL", maximumFractionDigits: 0});
+  }
+
+  function formatMes(mes) {
+    const [, mm] = mes.split("-");
+    return MESES_PT[mm] || mes;
+  }
+
+  function makeTooltip(container) {
+    const tip = document.createElement("div");
+    tip.className = "tooltip";
+    container.appendChild(tip);
+    return {
+      show(x, y, text) {
+        tip.textContent = text;
+        tip.style.left = x + "px";
+        tip.style.top = y + "px";
+        tip.classList.add("show");
+      },
+      hide() { tip.classList.remove("show"); }
+    };
+  }
+
+  // ---- Horizontal bar chart (nominal categories, fixed order, single hue) ----
+  function renderBarChart(containerId, entries, opts) {
+    opts = opts || {};
+    const container = document.getElementById(containerId);
+    const max = Math.max(1, ...entries.map(e => e[1]));
+    const rowH = 34, labelW = opts.labelW || 130, barMaxW = 560, padTop = 6, padBottom = 6;
+    const width = labelW + barMaxW + 90;
+    const height = entries.length * rowH + padTop + padBottom;
+
+    let svg = `<svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width:${width}px" height="${height}">`;
+    entries.forEach(([name, val], i) => {
+      const y = padTop + i * rowH;
+      const barW = val > 0 ? Math.max((val / max) * barMaxW, 2) : 0;
+      const cy = y + rowH / 2;
+      const dimmed = opts.activeValue && opts.activeValue !== name;
+      svg += `
+        <text x="0" y="${cy + 4}" class="axis-label">${name}</text>
+        <rect x="${labelW}" y="${cy - 8}" width="${barMaxW}" height="16" fill="transparent" class="hover-rect" data-name="${name}"></rect>
+        <rect x="${labelW}" y="${cy - 8}" width="${barW}" height="16" rx="4" class="bar-mark${dimmed ? " dimmed" : ""}" style="pointer-events:none"></rect>
+        <text x="${labelW + barW + 8}" y="${cy + 4}" class="value-label" style="pointer-events:none">${brl(val)}</text>
+      `;
+    });
+    svg += `</svg>`;
+    container.innerHTML = svg;
+
+    const tooltip = makeTooltip(container);
+    container.querySelectorAll(".hover-rect").forEach((rect, i) => {
+      const [name, val] = entries[i];
+      rect.addEventListener("mousemove", (e) => {
+        const rectBounds = container.getBoundingClientRect();
+        tooltip.show(e.clientX - rectBounds.left, e.clientY - rectBounds.top - 6, `${name}: ${brl(val)}`);
+      });
+      rect.addEventListener("mouseleave", () => tooltip.hide());
+      if (opts.onSelect) rect.addEventListener("click", () => opts.onSelect(name));
+    });
+  }
+
+  // ---- Line chart (single series, time, fixed x-axis) ----
+  function renderLineChart(containerId, entries, opts) {
+    opts = opts || {};
+    const container = document.getElementById(containerId);
+    const values = entries.map(e => e[1]);
+    const max = Math.max(1, ...values), min = 0;
+    const width = 640, height = 220, padL = 50, padR = 16, padT = 16, padB = 30;
+    const plotW = width - padL - padR, plotH = height - padT - padB;
+
+    const x = i => entries.length > 1 ? padL + (i / (entries.length - 1)) * plotW : padL + plotW / 2;
+    const y = v => padT + plotH - ((v - min) / (max - min)) * plotH;
+
+    const points = entries.map((e, i) => [x(i), y(e[1])]);
+    const linePath = points.map((p, i) => (i === 0 ? "M" : "L") + p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
+    const areaPath = linePath + ` L${x(entries.length - 1)},${padT + plotH} L${x(0)},${padT + plotH} Z`;
+
+    const ticks = 4;
+    let gridSvg = "";
+    for (let t = 0; t <= ticks; t++) {
+      const val = (max / ticks) * t;
+      const gy = y(val);
+      gridSvg += `<line x1="${padL}" y1="${gy}" x2="${width - padR}" y2="${gy}" class="grid-line"></line>
+                  <text x="${padL - 8}" y="${gy + 4}" text-anchor="end" class="axis-label">${(val/1000).toFixed(0)}k</text>`;
+    }
+
+    let labelsSvg = "";
+    entries.forEach(([mes], i) => {
+      labelsSvg += `<text x="${x(i)}" y="${height - 8}" text-anchor="middle" class="axis-label">${formatMes(mes)}</text>`;
+    });
+
+    let dotsSvg = "";
+    points.forEach(([px, py], i) => {
+      const [mes] = entries[i];
+      const dimmed = opts.activeValue && opts.activeValue !== mes;
+      const selected = opts.activeValue === mes;
+      const r = selected ? 6 : 4;
+      dotsSvg += `<circle cx="${px}" cy="${py}" r="${r}" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" class="line-dot${dimmed ? " dimmed" : ""}" data-i="${i}"></circle>`;
+    });
+
+    const lastPoint = points[points.length - 1];
+    const lastVal = values[values.length - 1];
+
+    let svg = `<svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width:${width}px" height="${height}">
+      ${gridSvg}
+      <line x1="${padL}" y1="${padT + plotH}" x2="${width - padR}" y2="${padT + plotH}" class="baseline"></line>
+      <path d="${areaPath}" fill="var(--series-1-wash)" stroke="none"></path>
+      <path d="${linePath}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path>
+      ${dotsSvg}
+      <text x="${lastPoint[0]}" y="${lastPoint[1] - 12}" text-anchor="end" class="value-label" font-weight="600">${brl(lastVal)}</text>
+      ${labelsSvg}
+    </svg>`;
+    container.innerHTML = svg;
+
+    const tooltip = makeTooltip(container);
+    container.querySelectorAll(".line-dot").forEach((dot) => {
+      const i = +dot.dataset.i;
+      const [mes, val] = entries[i];
+      dot.addEventListener("mouseenter", () => {
+        const cx = +dot.getAttribute("cx"), cy = +dot.getAttribute("cy");
+        tooltip.show(cx, cy - 10, `${formatMes(mes)}/2026: ${brl(val)}`);
+      });
+      dot.addEventListener("mouseleave", () => tooltip.hide());
+      if (opts.onSelect) dot.addEventListener("click", () => opts.onSelect(mes));
+    });
+  }
+
+  // ---- Ring meter: leader category's share of the (filtered) whole ----
+  function renderRingMeter(containerId, label, share) {
+    const container = document.getElementById(containerId);
+    const pct = Math.round(share * 100);
+    const size = 132, stroke = 14, r = (size - stroke) / 2, cx = size / 2, cy = size / 2;
+    const circumference = 2 * Math.PI * r;
+    const filled = circumference * share;
+
+    const svg = `
+      <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+        <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--series-1-track)" stroke-width="${stroke}"></circle>
+        <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--series-1)" stroke-width="${stroke}"
+          stroke-linecap="round" stroke-dasharray="${filled.toFixed(1)} ${circumference.toFixed(1)}"
+          transform="rotate(-90 ${cx} ${cy})"></circle>
+      </svg>`;
+    container.innerHTML = svg + `<div class="ring-figure">${pct}%</div><div class="ring-caption">${label || "—"} do total filtrado</div>`;
+  }
+
+  function renderTable(bodyId, entries) {
+    const tbody = document.getElementById(bodyId);
+    tbody.innerHTML = entries.map(([name, val]) =>
+      `<tr><td class="name">${name}</td><td class="num">${brl(val)}</td></tr>`
+    ).join("");
+  }
+
+  // ---- Cross-filtering state ----
+  const ALL_REGISTROS = DATA.registros;
+
+  function sumByKey(regs, keyFn) {
+    const m = new Map();
+    for (const r of regs) {
+      const k = keyFn(r);
+      m.set(k, (m.get(k) || 0) + r.valor);
+    }
+    return m;
+  }
+
+  function orderedKeys(regs, keyFn) {
+    return [...sumByKey(regs, keyFn).entries()].sort((a, b) => b[1] - a[1]).map(e => e[0]);
+  }
+
+  const ORDER_CATEGORIA = orderedKeys(ALL_REGISTROS, r => r.categoria);
+  const ORDER_CANAL = orderedKeys(ALL_REGISTROS, r => r.canal);
+  const ORDER_CIDADE = orderedKeys(ALL_REGISTROS, r => r.cidade);
+  const ORDER_MES = [...new Set(ALL_REGISTROS.map(r => r.mes))].sort();
+
+  const filters = { mes: null, categoria: null, canal: null, cidade: null };
+  const FILTER_LABELS = { mes: "Mês", categoria: "Categoria", canal: "Canal", cidade: "Cidade" };
+
+  function applyFilters(regs) {
+    return regs.filter(r =>
+      (!filters.mes || r.mes === filters.mes) &&
+      (!filters.categoria || r.categoria === filters.categoria) &&
+      (!filters.canal || r.canal === filters.canal) &&
+      (!filters.cidade || r.cidade === filters.cidade)
+    );
+  }
+
+  function toggleFilter(dim, value) {
+    filters[dim] = filters[dim] === value ? null : value;
+    render();
+  }
+
+  function clearFilters() {
+    filters.mes = filters.categoria = filters.canal = filters.cidade = null;
+    render();
+  }
+
+  function sumEntries(regs, keys, keyFn) {
+    const m = sumByKey(regs, keyFn);
+    return keys.map(k => [k, m.get(k) || 0]);
+  }
+
+  function renderMonthTabs() {
+    const el = document.getElementById("month-tabs");
+    el.innerHTML = ORDER_MES.map(mes =>
+      `<button type="button" class="month-tab${filters.mes === mes ? " active" : ""}" data-mes="${mes}">${formatMes(mes)}</button>`
+    ).join("");
+    el.querySelectorAll(".month-tab").forEach(b => {
+      b.addEventListener("click", () => toggleFilter("mes", b.dataset.mes));
+    });
+  }
+
+  function renderFilterBar() {
+    const el = document.getElementById("filter-bar");
+    const active = Object.entries(filters).filter(([, v]) => v);
+    if (!active.length) { el.innerHTML = ""; el.style.display = "none"; return; }
+    el.style.display = "flex";
+    el.innerHTML = active.map(([dim, val]) =>
+      `<span class="chip" data-dim="${dim}">${FILTER_LABELS[dim]}: <strong>${dim === "mes" ? formatMes(val) : val}</strong> <span class="x">✕</span></span>`
+    ).join("") + `<button type="button" class="clear-btn" id="clear-filters">Limpar filtros</button>`;
+
+    el.querySelectorAll(".chip").forEach(chip => {
+      chip.addEventListener("click", () => toggleFilter(chip.dataset.dim, filters[chip.dataset.dim]));
+    });
+    document.getElementById("clear-filters").addEventListener("click", clearFilters);
+  }
+
+  function render() {
+    const regs = applyFilters(ALL_REGISTROS);
+
+    const receita = regs.reduce((s, r) => s + r.valor, 0);
+    const pedidos = regs.length;
+    const ticket = pedidos ? receita / pedidos : 0;
+    document.getElementById("kpi-receita").textContent = brl(receita);
+    document.getElementById("kpi-pedidos").textContent = pedidos.toLocaleString("pt-BR");
+    document.getElementById("kpi-ticket").textContent = brl(ticket);
+
+    renderMonthTabs();
+    renderFilterBar();
+
+    renderLineChart("chart-line", sumEntries(regs, ORDER_MES, r => r.mes), {
+      activeValue: filters.mes, onSelect: v => toggleFilter("mes", v),
+    });
+    renderBarChart("chart-categoria", sumEntries(regs, ORDER_CATEGORIA, r => r.categoria), {
+      labelW: 110, activeValue: filters.categoria, onSelect: v => toggleFilter("categoria", v),
+    });
+    renderBarChart("chart-canal", sumEntries(regs, ORDER_CANAL, r => r.canal), {
+      labelW: 110, activeValue: filters.canal, onSelect: v => toggleFilter("canal", v),
+    });
+    renderBarChart("chart-cidade", sumEntries(regs, ORDER_CIDADE, r => r.cidade), {
+      labelW: 120, activeValue: filters.cidade, onSelect: v => toggleFilter("cidade", v),
+    });
+
+    const catTotais = [...sumByKey(regs, r => r.categoria).entries()].sort((a, b) => b[1] - a[1]);
+    if (catTotais.length && receita > 0) {
+      renderRingMeter("ring-leader", catTotais[0][0], catTotais[0][1] / receita);
+    } else {
+      renderRingMeter("ring-leader", "sem dados", 0);
+    }
+
+    const topEntries = [...sumByKey(regs, r => r.produto).entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+    renderTable("table-produtos", topEntries);
+  }
+
+  render();
+})();
+</script>

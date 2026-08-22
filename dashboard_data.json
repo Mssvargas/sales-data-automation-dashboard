@@ -50,5 +50,2903 @@
     "Santos": 10424.69,
     "Sao Paulo": 10168.6,
     "Ribeirao Preto": 9888.79
-  }
+  },
+  "registros": [
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Camiseta Estampada",
+      "valor": 99.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 220.83
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Shorts",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Floral",
+      "valor": 179.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Sandalia Rasteira",
+      "valor": 69.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Shorts",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Shorts Sarja",
+      "valor": 59.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Jaquetas",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Jaqueta Jeans",
+      "valor": 143.91
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Basica Branca",
+      "valor": 31.92
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Tenis Casual Branco",
+      "valor": 299.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Jaqueta Jeans",
+      "valor": 287.82
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 134.91
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Reta",
+      "valor": 287.76
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 359.76
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 110.42
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Não informado",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 39.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 209.7
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 254.75
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 103.92
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Basica Branca",
+      "valor": 39.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Sandalia Rasteira",
+      "valor": 139.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Skinny",
+      "valor": 350.73
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 79.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 159.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Reta",
+      "valor": 101.92
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Reta",
+      "valor": 107.91
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 59.42
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Basica Branca",
+      "valor": 31.92
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Shorts",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 125.82
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 143.84
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Blusa de Frio Trico",
+      "valor": 239.7
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Sandalia Rasteira",
+      "valor": 55.92
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Camiseta Basica Branca",
+      "valor": 39.9
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Blusa de Frio Trico",
+      "valor": 127.84
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Basica Branca",
+      "valor": 101.74
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Moletons",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Shorts",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Vestido Floral",
+      "valor": 80.91
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 99.8
+    },
+    {
+      "mes": "2026-01",
+      "categoria": "Camisetas",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Estampada",
+      "valor": 42.41
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 79.84
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 159.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Shorts",
+      "canal": "Loja Fisica",
+      "cidade": "Sao Paulo",
+      "produto": "Shorts Sarja",
+      "valor": 53.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 319.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 207.84
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 79.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 127.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Estampada",
+      "valor": 44.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Loja Fisica",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Basica Branca",
+      "valor": 39.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Shorts",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 107.82
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "Não informado",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 199.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Shorts",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Shorts Sarja",
+      "valor": 161.73
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 127.24
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 271.83
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Skinny",
+      "valor": 389.7
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Floral",
+      "valor": 161.82
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 79.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Não informado",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Basica Branca",
+      "valor": 31.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 350.73
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 319.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Reta",
+      "valor": 239.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 209.7
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Tenis Casual Branco",
+      "valor": 239.84
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 229.25
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 71.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Sandalia Rasteira",
+      "valor": 69.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Jaqueta Jeans",
+      "valor": 135.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 199.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 407.75
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Blusa de Frio Trico",
+      "valor": 71.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 62.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 79.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 149.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 569.7
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Blusa de Frio Trico",
+      "valor": 191.76
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 79.92
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 80.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Shorts",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 107.82
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 220.83
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 259.8
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Jaqueta Jeans",
+      "valor": 255.84
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Sandalia Rasteira",
+      "valor": 59.42
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Jaquetas",
+      "canal": "Loja Fisica",
+      "cidade": "Sao Paulo",
+      "produto": "Jaqueta Jeans",
+      "valor": 135.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 189.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 152.83
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 269.82
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 169.83
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 79.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Longo Festa",
+      "valor": 170.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Reta",
+      "valor": 119.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Não informado",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Estampada",
+      "valor": 42.41
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 127.42
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 67.83
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Shorts",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Shorts Sarja",
+      "valor": 53.91
+    },
+    {
+      "mes": "2026-02",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 80.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 149.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Shorts",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Shorts Sarja",
+      "valor": 59.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Vestido Longo Festa",
+      "valor": 455.76
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 199.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Jaquetas",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 255.84
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 479.7
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 299.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Sandalia Rasteira",
+      "valor": 62.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 269.7
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Jaquetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Jaqueta Jeans",
+      "valor": 159.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Sandalia Rasteira",
+      "valor": 69.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 143.84
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Reta",
+      "valor": 239.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Jaquetas",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 319.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 84.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calças",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 103.92
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Tenis Casual Branco",
+      "valor": 239.84
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 89.82
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Skinny",
+      "valor": 220.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 110.42
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 134.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 179.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 239.7
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Shorts Sarja",
+      "valor": 179.7
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 220.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Moletons",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 239.76
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Não informado",
+      "cidade": "Santos",
+      "produto": "Vestido Longo Festa",
+      "valor": 512.73
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 135.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Jaquetas",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Jaqueta Jeans",
+      "valor": 127.92
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Shorts",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 110.42
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 80.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 189.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 67.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Vestidos",
+      "canal": "Não informado",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Longo Festa",
+      "valor": 322.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 134.91
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Tenis Casual Branco",
+      "valor": 254.83
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Camiseta Basica Branca",
+      "valor": 39.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-03",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 69.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Reta",
+      "valor": 203.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Reta",
+      "valor": 107.91
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 151.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 118.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 179.82
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 67.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 79.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 149.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Estampada",
+      "valor": 119.76
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Basica Branca",
+      "valor": 67.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Camiseta Basica Branca",
+      "valor": 39.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Sandalia Rasteira",
+      "valor": 139.8
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 79.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Longo Festa",
+      "valor": 322.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 139.8
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 161.41
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Longo Festa",
+      "valor": 322.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 76.42
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Tenis Casual Branco",
+      "valor": 254.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 233.82
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Camiseta Basica Branca",
+      "valor": 79.8
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Skinny",
+      "valor": 389.7
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 89.91
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Skinny",
+      "valor": 110.42
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 189.9
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 159.8
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calças",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 233.82
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Vestido Longo Festa",
+      "valor": 161.41
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Tenis Casual Branco",
+      "valor": 254.83
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 143.82
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 79.92
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Shorts",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 152.74
+    },
+    {
+      "mes": "2026-04",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Longo Festa",
+      "valor": 189.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 143.76
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 139.8
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 59.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Reta",
+      "valor": 107.91
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Não informado",
+      "cidade": "Campinas",
+      "produto": "Sandalia Rasteira",
+      "valor": 125.82
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 127.84
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 239.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 59.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Estampada",
+      "valor": 42.41
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Sandalia Rasteira",
+      "valor": 188.73
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Camiseta Estampada",
+      "valor": 79.84
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Não informado",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Shorts Sarja",
+      "valor": 152.74
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 207.84
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Jaqueta Jeans",
+      "valor": 127.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Sao Paulo",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 167.76
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Reta",
+      "valor": 305.75
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Shorts Sarja",
+      "valor": 50.91
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Tenis Casual Branco",
+      "valor": 149.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Moletom Capuz",
+      "valor": 169.83
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 379.8
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 269.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 125.82
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 71.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 269.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Longo Festa",
+      "valor": 151.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Moletons",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 179.82
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 143.82
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Camiseta Basica Branca",
+      "valor": 119.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 101.74
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 99.8
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Estampada",
+      "valor": 149.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 322.83
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 79.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Blusa de Frio Trico",
+      "valor": 79.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Reta",
+      "valor": 119.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Reta",
+      "valor": 119.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 161.82
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Camiseta Estampada",
+      "valor": 79.84
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Sandalia Rasteira",
+      "valor": 69.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Tenis Casual Branco",
+      "valor": 254.83
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Calca Jeans Skinny",
+      "valor": 207.84
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Tenis Casual Branco",
+      "valor": 149.9
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 431.73
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Sandalia Rasteira",
+      "valor": 62.91
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Sandalia Rasteira",
+      "valor": 209.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 179.8
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 299.7
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Tenis Casual Branco",
+      "valor": 269.82
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Shorts",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Shorts Sarja",
+      "valor": 50.91
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Basica Branca",
+      "valor": 31.92
+    },
+    {
+      "mes": "2026-05",
+      "categoria": "Calças",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Reta",
+      "valor": 107.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 188.73
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 199.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Vestido Floral",
+      "valor": 161.82
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Não informado",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 209.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Blusa de Frio Trico",
+      "valor": 159.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Vestido Longo Festa",
+      "valor": 189.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 135.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Estampada",
+      "valor": 42.41
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "WhatsApp",
+      "cidade": "Sorocaba",
+      "produto": "Jaqueta Jeans",
+      "valor": 159.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 84.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 139.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 159.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Jaqueta Jeans",
+      "valor": 127.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Reta",
+      "valor": 119.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Não informado",
+      "cidade": "Sao Paulo",
+      "produto": "Tenis Casual Branco",
+      "valor": 359.76
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Longo Festa",
+      "valor": 484.25
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Basica Branca",
+      "valor": 67.83
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Estampada",
+      "valor": 42.41
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Camiseta Basica Branca",
+      "valor": 33.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 299.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Longo Festa",
+      "valor": 151.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 116.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 99.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 179.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 159.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Não informado",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 161.82
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 299.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Moletom Capuz",
+      "valor": 269.73
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Longo Festa",
+      "valor": 170.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 111.84
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Jaqueta Jeans",
+      "valor": 143.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 67.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 299.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 135.83
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Não informado",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 39.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 84.83
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 159.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Blusa de Frio Trico",
+      "valor": 63.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Não informado",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 76.42
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Loja Fisica",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Skinny",
+      "valor": 220.83
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 125.82
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Sandalia Rasteira",
+      "valor": 55.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Jaqueta Jeans",
+      "valor": 159.9
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Blusa de Frio Trico",
+      "valor": 71.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Vestido Longo Festa",
+      "valor": 569.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Jaqueta Jeans",
+      "valor": 479.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Camiseta Estampada",
+      "valor": 149.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Blusas",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Blusa de Frio Trico",
+      "valor": 191.76
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Camiseta Estampada",
+      "valor": 44.91
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Vestido Longo Festa",
+      "valor": 322.83
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 255.84
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Moletons",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Moletom Capuz",
+      "valor": 299.7
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 161.82
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Shorts",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Shorts Sarja",
+      "valor": 119.8
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 207.84
+    },
+    {
+      "mes": "2026-06",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 239.84
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 179.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Vestido Longo Festa",
+      "valor": 379.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Não informado",
+      "cidade": "Ribeirao Preto",
+      "produto": "Tenis Casual Branco",
+      "valor": 134.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Reta",
+      "valor": 215.82
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Shorts",
+      "canal": "Loja Fisica",
+      "cidade": "Santos",
+      "produto": "Shorts Sarja",
+      "valor": 53.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Sandalia Rasteira",
+      "valor": 139.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 149.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 79.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "Instagram",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Floral",
+      "valor": 269.7
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 119.92
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Moletons",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Não informado",
+      "cidade": "Sorocaba",
+      "produto": "Camiseta Estampada",
+      "valor": 84.83
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Tenis Casual Branco",
+      "valor": 299.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 80.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Jaquetas",
+      "canal": "Site",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 407.75
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Vestido Floral",
+      "valor": 89.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 159.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Jaquetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Jaqueta Jeans",
+      "valor": 159.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Santos",
+      "produto": "Sandalia Rasteira",
+      "valor": 62.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Skinny",
+      "valor": 207.84
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Estampada",
+      "valor": 44.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Campinas",
+      "produto": "Sandalia Rasteira",
+      "valor": 55.92
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 271.83
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Jaquetas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Jaqueta Jeans",
+      "valor": 319.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Jaquetas",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Jaqueta Jeans",
+      "valor": 143.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Loja Fisica",
+      "cidade": "Ribeirao Preto",
+      "produto": "Camiseta Basica Branca",
+      "valor": 79.8
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 79.84
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "WhatsApp",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 49.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Camiseta Estampada",
+      "valor": 149.7
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Mercado Livre",
+      "cidade": "Campinas",
+      "produto": "Tenis Casual Branco",
+      "valor": 127.42
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Vestido Floral",
+      "valor": 80.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "Site",
+      "cidade": "Sao Paulo",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "Loja Fisica",
+      "cidade": "Sorocaba",
+      "produto": "Vestido Longo Festa",
+      "valor": 151.92
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Santos",
+      "produto": "Tenis Casual Branco",
+      "valor": 269.82
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calçados",
+      "canal": "Instagram",
+      "cidade": "Sao Paulo",
+      "produto": "Sandalia Rasteira",
+      "valor": 69.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Vestidos",
+      "canal": "Mercado Livre",
+      "cidade": "Ribeirao Preto",
+      "produto": "Vestido Floral",
+      "valor": 229.25
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "Loja Fisica",
+      "cidade": "Campinas",
+      "produto": "Calca Jeans Reta",
+      "valor": 119.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Camisetas",
+      "canal": "Site",
+      "cidade": "Santos",
+      "produto": "Camiseta Estampada",
+      "valor": 44.91
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Calças",
+      "canal": "WhatsApp",
+      "cidade": "Santos",
+      "produto": "Calca Jeans Skinny",
+      "valor": 129.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Moletons",
+      "canal": "WhatsApp",
+      "cidade": "Ribeirao Preto",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    },
+    {
+      "mes": "2026-07",
+      "categoria": "Moletons",
+      "canal": "Site",
+      "cidade": "Sorocaba",
+      "produto": "Moletom Capuz",
+      "valor": 99.9
+    }
+  ]
 }

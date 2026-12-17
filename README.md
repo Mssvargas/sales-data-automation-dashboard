@@ -46,7 +46,7 @@ do template, sempre com os dados atualizados.
 ## Stack
 
 Python, pandas, openpyxl. Dashboard em HTML/CSS/JS puro (sem dependências,
-sem build step) — paleta de cores validada para daltonismo/contraste.
+sem build step) — na identidade visual da Argúcia, com uma cor de destaque e o resto em cinza.
 
 ## Como usar isso no perfil freelancer
 
@@ -55,3 +55,14 @@ sem build step) — paleta de cores validada para daltonismo/contraste.
 - Descrição sugerida pra proposta: *"Automatizo limpeza de planilhas de vendas
   bagunçadas e gero relatórios executivos + dashboard interativo (estilo Power BI),
   prontos em minutos."*
+
+## Identidade visual e contato
+
+As telas seguem o design system da **Argúcia Dados e Decisões**: fundo escuro, latão como
+única cor de destaque, fonte Inter e o logo da marca. O botão no topo troca para o tema claro.
+
+- Site: <https://arguciadados.com.br>
+- WhatsApp: [(54) 99115-6533](https://wa.me/5554991156533)
+- E-mail: <contato@arguciadados.com.br>
+- LinkedIn: <https://linkedin.com/in/marlonssv>
+- GitHub: <https://github.com/Mssvargas>

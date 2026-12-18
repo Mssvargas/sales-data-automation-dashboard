@@ -58,8 +58,9 @@ sem build step) — na identidade visual da Argúcia, com uma cor de destaque e 
 
 ## Identidade visual e contato
 
-As telas seguem o design system da **Argúcia Dados e Decisões**: fundo escuro, latão como
-única cor de destaque, fonte Inter e o logo da marca. O botão no topo troca para o tema claro.
+As telas seguem o design system da **Argúcia Dados e Decisões**: latão como única cor de
+destaque, fonte Inter e o logo da marca. O tema claro é o padrão; o botão no topo troca para o
+escuro, e o outro botão volta ao portfólio no site.
 
 - Site: <https://arguciadados.com.br>
 - WhatsApp: [(54) 99115-6533](https://wa.me/5554991156533)
